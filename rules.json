@@ -1,9 +1,10 @@
 {
  "format": 1,
- "version": 202612012008,
- "generated": "2026-12-01T20:08:33Z",
+ "version": 202612012043,
+ "generated": "2026-12-01T20:43:51Z",
  "sources": [
   "objective-see",
+  "malwarebazaar",
   "pulse"
  ],
  "hashes": {
@@ -27,6 +28,16 @@
    "type": "virus (poc)",
    "source": "objective-see"
   },
+  "045b1fd31c2c0d944f4f7f2e511d16442c4c1bde9b466d960951d6d51a4b403a": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "05a0ec20dcf9a0a0cf56e4f2b0de3fa034057e5588213ebd949d2d881f17f27d": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "06bf4694bb53c4fc09f1304b28798d28eb06ef0bcc79cbec6098b7dd69288506": {
    "name": "AoboKeylogger (Baoba)",
    "type": "keylogger",
@@ -36,6 +47,26 @@
    "name": "Careto (Mask)",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "072b421ccdc3b5c76c90d0003c18c9748b4d603142fc2b145347a8fd2e3f092e": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "07428773dff45db4a46dfb82bd400645275424459c9bbc2f6df4562c1ac12b72": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "0a8dd428f0c3ea0fb21d14108f60b2b60589a719738da3cc748ef709f0363b40": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "0b23d88192e14131d5faab3ba1a666d54365aecbbfa61b8b90ba8c611748c0b1": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "0cd8cb2455341e4f0b8094a40a9d25593bd2b8051336d38ebb9858c2431d1123": {
    "name": "Crisis (Davinci, Morcut)",
@@ -72,10 +103,30 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "145eded316b3c150b0c9faf4ba7ed80336ae82f1a0ed78cbe2ec4693f148b809": {
+   "name": "macho_145eded316b3.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "14a12b6e78d918cfebd5c9086de4e3b3321166ac416e2211b2c75ed299c21c65": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "15af5bbf3c8d5e5db41fd7c3d722e8b247b40f2da747d5c334f7fd80b715a649": {
    "name": "CrossRAT",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "17ed7ddbd399260cc661990080370835bbe583fb05c6df9774cbfd2f11c24c17": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "18141fa71c2a6bc8405cc8e54e2ff8f012931bb0854f85a3607132ffed339fa0": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "18e1db7c37a63d987a5448b4dd25103c8053799b0deea5f45f00ca094afe2fe7": {
    "name": "GMERA",
@@ -102,15 +153,40 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "1e25cf4bb97e51793c7bfbafc5b2e67eda9dcac1e189a1ff393d79930dd51858": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "205f5052dc900fc4010392a96574aed5638acf51b7ec792033998e4043efdf6c": {
    "name": "FruitFly (Quimitchin)",
    "type": "backdoor",
    "source": "objective-see"
   },
+  "230d5138a32da5866916afdf29894800981cd772fcdda9f7319f838731766f63": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "24b96fe5330eec368fadd83e627e517e89b62685ca4cd7a84e7336a2c8bdc077": {
+   "name": "macho_24b96fe5330e.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "26d7fb4417082be45bfe2df84fe9f40bcb1173795468d4f2e20f2305eaa3ede4": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "273633eee4776aef40904124ed1722a0793e6567f3009cdb037ed0a9d79c1b0b": {
    "name": "CloudMensis",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "292382ba02c7943b3bfa696baa464cd84a751d7b1dd446a6736595bb6ee9fa25": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "29bb22553c16b32057b30c240b30e2f4fe107d9ccfb6b2d0dbece6f41a2419d6": {
    "name": "Covid",
@@ -132,6 +208,11 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "2b46e3a255c844d14ab9a611d62a350071c22a2c17aeaca10980ef3c257b6d6c": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "313efd27555f2d024e56d88a31ffda045e0e0d13db868867e416f0330e3ba773": {
    "name": "ElectrumStealer",
    "type": "cryto stealer",
@@ -141,6 +222,11 @@
    "name": "Tsunami (Kaiten)",
    "type": "IRC bot",
    "source": "objective-see"
+  },
+  "343dc9c33446edc38b4c6552f25aa805fef45911f5760990cd76982afe0587fd": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "34561763c4c43a8811d7eb404f5dee72a17d2fff3e20f458fc6a9247043ecbb6": {
    "name": "LaoShu",
@@ -161,6 +247,11 @@
    "name": "WatchCat",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "3c70ddae8cec9e575351d045a526d3072d1d6b752eebc36f7f5163fdd915048b": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "3ca31b2adb859da61747f8c60c10afddde43b739482aeb104d992ef5764cac7c": {
    "name": "BadBunny",
@@ -187,6 +278,21 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "41fa75a75894f68c4a1478d9b0ec4c3cff5ac80d809ba20bb9960bda7aaa9bea": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "42bc2ecf37f76d9365043f86fbec852d9b2116c68c73061f2330128c186bbf93": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "4367c5d2daff410a0df46a3083a7f292cbb6d9ec656b7c39ba3b352d25ecd897": {
+   "name": "4367c5d2daff410a0df46a3083a7f292cbb6d9ec656b7c39ba3b352d25ecd897.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "437a6eb61be177eb6c6652049f41d0bc4460b6743bc9222db95b947bfe68f08f": {
    "name": "Siggen",
    "type": "backdoor",
@@ -197,20 +303,45 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "455aa926a1fd86b74b4bff9dc6f48c7e5a7d38e8061049714d82f0aabe29eecd": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "458a9ac086116fa011c1a7bd49ac15f386cd95e39eb6b7cd5c5125aef516c78c": {
    "name": "ChatZum (Okaz, Zako)",
    "type": "adware",
    "source": "objective-see"
+  },
+  "4792afe157cc4cdff5058cc0fd2a25b6d25f72b4bcd6733e47cecf45ea417725": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "4863d9a15f3a1ed5dd1f84cf9883eafb6bf2b483c2c6032cfbf0d3caf3cf6dd8": {
    "name": "GetShell",
    "type": "backdoor",
    "source": "objective-see"
   },
+  "49498bad89be464b89904a3465a50bef9ac11c7cacb64591f5ef3fb742482245": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "4a5c2b0b36cb79fc319acde0808333b9af901a0048c51226a08e89ca9b370e6d": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "4cd7c5ee322e55b1c1ae49f152629bfbdc2f395e9d8c57ce65dbb5d901f61ac1": {
    "name": "IPStorm",
    "type": "botnet",
    "source": "objective-see"
+  },
+  "4d35322db81086b47ecb1f81e84066c929dc8215c8be26ab8c37100848aaba08": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "4e4383494fc34afd6d0ceb9fb6b91cbdfd2a7ac662b6116c129719e04881d9cf": {
    "name": "Lamzev (Malez)",
@@ -237,6 +368,11 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "5124995a6427fad6c7d21b8374e3eba24f5e93a0d1e9858bd7754337ac426e7d": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "529a659259e1a816d9192aab7b97d0281776ab8ef360d2c6c95e14a03ccda06a": {
    "name": "SniperSpy",
    "type": "backdoor",
@@ -262,6 +398,21 @@
    "type": "adware",
    "source": "objective-see"
   },
+  "5786416a04b0a8b2af0388d7fc9aa77ffd5853aedb46e6a693db1e1951f0c48f": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "57e0499298a28196197e2a662676b78fcdade82ddc1935098e27b9877ff4a9d9": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "57e8071384bb632229d417336ef00e33a8385a96aa7998527d7bfbfc996414ec": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "584166fab1760af53fc1e41227555e7d90634dbc1c803c427beba2e27e0a406d": {
    "name": "Cosmac (iAdware, Macrocosm)",
    "type": "adware (poc)",
@@ -277,6 +428,11 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "5c61602b5560ec9b05a25b9bd1e816536639f71ee08d4fee93902bc37e37d69c": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "5c884be3635eb55ce02e141d6fb07f760b6dbcace54f2217c69f287292ce59f6": {
    "name": "ElectroRAT",
    "type": "cryto stealer",
@@ -286,6 +442,11 @@
    "name": "WeaponX",
    "type": "rootkit (poc)",
    "source": "objective-see"
+  },
+  "5cf94312195d71b41f20a8481e9ecde60a5a646b48d25816357d1484096f2e93": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "5d4f4fb2a663f1f79fb96edcd832374304af877938747b5844daacf4beba2427": {
    "name": "WireLurker (Machook)",
@@ -307,6 +468,21 @@
    "type": "adware",
    "source": "objective-see"
   },
+  "6227c69f71a9622786d1e81fef620777c9b681ec448c83c211590e309b5261fb": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "6254c3dbfe189e6599bad9a47acb6ea894fae63f6d74cf85afcd83f4cd1b7ddf": {
+   "name": "macosinfostealer.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "64257f2e75579aae0687acd2ebf26ed3b889390c440554bc371b1a6e6ec4e42f": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "6614978ab256f922d7b6dbd7cc15c6136819f4bcfb5a0fead480561f0df54ca6": {
    "name": "XCSSET",
    "type": "virus",
@@ -322,6 +498,16 @@
    "type": "adware",
    "source": "objective-see"
   },
+  "69f2c46aeaa2bb8292da05eb19438c139cd6837e6e94ad1afe4162f46ec0cca5": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "6a22d1d36d28600a812e47f29e9e9fd8a0f813e47fdbfe4084aa0b6c24fc43b0": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "6b379289033c4a17a0233e874003a843cd3c812403378af68ad4c16fe0d9b9c4": {
    "name": "Systemd (Demsty)",
    "type": "backdoor",
@@ -331,6 +517,11 @@
    "name": "PokerStealer (CorPref)",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "6cd1fa437ccec6d96f5852b81e1f71099bc43f47742cb003001aee1f3502ed30": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "6e22a1d9f931ac1c026f5ac953d88e84f507a9ca51dfd089f4f2539ce4369cb8": {
    "name": "MacInstaller",
@@ -347,15 +538,45 @@
    "type": "adware/pup",
    "source": "objective-see"
   },
+  "70f3c151581a5311000233f9cc7719d9361810b5f33186b1ddc887cfa8e84c09": {
+   "name": "macho_70f3c151581a.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "729778cf1457791ae4d4f694630e152c4fb09c21c70c815723ba1485ce0f7d8e": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "72ab9da750f3ebf8faa2fffc317d4ab5a08a53517aed66e30ce6f6c089facfae": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "72faddac4693246e17eacc189d622008a9c5233b28361c8eb39c245d5a4bd74f": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "73db41f31814c1a73548d0f1eefe03aaa789f09dc9a40279d64cca2dfb0e9817": {
    "name": "InstallCap",
    "type": "adware",
    "source": "objective-see"
   },
+  "753b0f616e469f7312999e823f5552a2804c568d8b42a497c89da4d0db8a0f4f": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "7593ec1357315431b04a17a55f01bd1295ca4b00ce8b910f8854a7e414e8f2cc": {
    "name": "KeySteal",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "7727a445f46657e8773dea08440b5fd751524efc1a3cd8883bffb63a1586e7e8": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "7a52d986cfab16abd0c6197a3c1f10299124c1c8738a148898591bc8a717b29a": {
    "name": "AppleJeus",
@@ -366,6 +587,16 @@
    "name": "AdWind",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "7b2b8dce8c61a9a9e3914c23506a0966c93e5d6ece5a66347e81bca326debc0c": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "7cb420d5003d8267f1f61f4e0da25671f608211ad8850eb9ffa3d7203c29384a": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "7de99c3d66358724f73941d95e76bb6c6d34df3f751b146ced4b8fc6270387ed": {
    "name": "Tored",
@@ -397,10 +628,20 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "84d8e1333a3111a3c505512821d861aef49aa29277953b4713c3a1beac013715": {
+   "name": "84d8e1333a3111a3c505512821d861aef49aa29277953b4713c3a1beac013715.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "852ff1b97c1155fc28b14f5633a17de02dcace17bdc5aadf42e2f60226479eaf": {
    "name": "Shlayer",
    "type": "adware",
    "source": "objective-see"
+  },
+  "85714cc329c072ad145960d1465af250f2a71941f981b7951abbe2b90f47f8f2": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "868926dc8773abddb806327b3ca9928e9d76a32abd273ea16ed73f4286260724": {
    "name": "DevilRobber",
@@ -457,6 +698,11 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "918eb4dd40ff14b8baf5663bce173f6988c75ca5517cb991403fea8f75259b15": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "919d049d5490adaaed70169ddd0537bfa2018a572e93b19801cf245f7fd28408": {
    "name": "Hydromac",
    "type": "adware",
@@ -477,20 +723,45 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "9a3849a97ae51bbd26952ffa98b4002de7eddfcce61a6e08ac9c6c766a2886a3": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "9ba02f8a985ec1a99ab7b78fa678f26c0273d91ae7cbe45b814e6775ec477598": {
    "name": "NukeSped",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "9eea7a9f4ab7693d1f941a01bf130aaa0d761316557613db78ecad93120ff270": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "9ff4be49e1f1b4873e02f692d4c4683420237a73acab3d0258ec7154c3921794": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "a4d8367dc2df3a8539b9baf8ee48d09f5a8e9f9d2d58431909de0bb0816464a0": {
    "name": "GoPhoto",
    "type": "adware/pup",
    "source": "objective-see"
   },
+  "a63dad7ca8fda3d1dc7ce72f61af746f1bdebb86d8b1005644e36ab95652a62e": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "a771a1271c388f1ee0e5ae7076b22b4edec2a9509bdbe23ade6a6ad368bc4435": {
    "name": "IceFog (PrxlA)",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "a85934edc7eee092593c4f4a463f3ec433749680f8774d182c3331ccaca41777": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "a899a7d33d9ba80b6f9500585fa108178753894dfd249c2ba64c9d6a601c516b": {
    "name": "LamePyre",
@@ -506,6 +777,21 @@
    "name": "PerfectKeylog (Blazing Keylogger)",
    "type": "keyloggger",
    "source": "objective-see"
+  },
+  "ab11f6b4eddd571ef1c3f5705b39e02092eb4ef3449a02779e2b0329b40e35f4": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "adbf4c3878e87b93ec76fb166e51dee95c8065724e448ae738b6bfa8cd7f87c8": {
+   "name": "macho_adbf4c3878e8.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "ade204a74eb9d799049c25b88bcf1090932496ea3cf80a00b9fb7293dae89ab0": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "ae00bcacc5947754b018b043d3fa746caca850fe0715d5ea47ba94df58171690": {
    "name": "FakeFileOpener",
@@ -527,6 +813,11 @@
    "type": "password stealer",
    "source": "objective-see"
   },
+  "b07d9aab253e904d82657cc4089326e169f869120b5612b45fd8c87eb9061476": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "b0ac156a6da66af84511438580a392608d4268f6f74caa32af6d693cbbeba0ab": {
    "name": "Renepo (Opener)",
    "type": "worm",
@@ -542,6 +833,11 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "b125a41eff1cc8ad6eef2c2d73e82e6ad082102b953891a11d6deeab62db79fa": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "b1425160855d359c8e237196e36ec9e61ee495dae9ae1fe27848835f013f34ab": {
    "name": "Spigot",
    "type": "adware",
@@ -552,10 +848,20 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "b245209d643e1d5bbfa3743ff3cd0d2927ba3cd290bae84d4f6f51c2aa0fe2cc": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "b34738e181a6119f23e930476ae949fc0c7c4ded6efa003019fa946c4e5b287a": {
    "name": "EvilQuest",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "b3ccca833ee6b3b6512e0cb20343a2709566c8d6c6c370abd1286bda0b65a637": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "b42dc4c261220df991da8c91cc20a857c6baf902d2af62a092fb8937c81ef04a": {
    "name": "MacKontrol (MacControl, Tibet)",
@@ -572,10 +878,50 @@
    "type": "adware",
    "source": "objective-see"
   },
+  "b606dbacf06adf631d7582459fe2a30529b65fcdd07f260698e12c3a6a8716e0": {
+   "name": "macho_b606dbacf06a.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "b90f06d3a57e70b583f08c608a758a77b6c2ff814889e4e2df5e8e2e97cf1ee6": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "bac24c644b8e7b7c5f4d66ddccd89be575ecf0676f4d22e4ae69752af602262b": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "bb38c8255da8daf088dec2cfcf0ac1332f33a0d8d26ab7076c3bda103a45cc31": {
    "name": "KoobFace (Boonana)",
    "type": "worm",
    "source": "objective-see"
+  },
+  "bc74b61b8a41361a35202dbe6fdfbf417cc2e2271cdee16fdcb60959c54c3550": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "bd853a26439446f16c7d467dd910104825dc35e9605c298375b34b238f33c795": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "bda53918b450f8c77978111c21312b2b7dcdee7cc08ae649b3ece93018366919": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "bdc756be5348b34547d85032ba8697a97b5e2369bf13b0f44c233d43d9563d5a": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "bdebb3677c1545e01df955e5139e616f74ff5ab6930c9dfb481e5b88a684ca25": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "c0a0c4ca87d1f6b4be7f5f549fce531fbf0df871cc9f1eb38aa12a8273ad7e81": {
    "name": "MacVX",
@@ -592,10 +938,30 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "c4414f1ac1d3cc712f36334dcc29dd7680895bc0cea234c83acea60db2c3b535": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "c443cfdfb9f378164e9ba0a739115c2e15f78d0ee02396f494516e769a616fbb": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "c4b6845e50fd4dce0fa69b25c7e9f7d25e6a04bbca23c279cc13f8b274d865c7": {
    "name": "CallMe",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "c641f4348f2a2863a1435a32785d09aa05d14cfacc81cda83e5a0e7870ac4e46": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "c69c0b8e1146cf1a2355740903999ab71da9ac00c9555b2968ef6b27286d7d07": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "c6f0284d3449fa1e5c463b8076df5bf7d02db79521d5c141f409cdf37045cf5d": {
    "name": "Puper (DNSChanger, Jahlav, RSPlug-F)",
@@ -617,10 +983,35 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "c935b2a1a2cec37a1d1d4114798b1e4a0383da6d796d2b74201a56160be80b8a": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "c9c7c7f1afa1d0760f63d895b8c9d5ab49821b2e4fe596b0c5ae94c308009e89": {
    "name": "FileCoder",
    "type": "ransomware",
    "source": "objective-see"
+  },
+  "ca594668d363bd9d20cd0b1b40f70ee319649b21aa5b2c528d27c3c4d1d8e703": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "ca5e8cc53c23cf529e32043057eadd77751b40e1a7c741468142528f5e7601c8": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "ca607da37ef168ef29358cf0db7ccdda37d10961980bf5e42a1bc7e40cff6693": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "cb6f9a560320b9d1b4ab9dc3e81af9bcc1d456b8c426bf18e0e807d32506ac1e": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "ced05b1f429ade707691b04f59d7929961661963311b768d438317f4d3d82953": {
    "name": "Dummy",
@@ -662,15 +1053,50 @@
    "type": "ransomware",
    "source": "objective-see"
   },
+  "d2a0ae8f851ab8e940191f8b11f47fdfafa9469b5cfc175dcdb222bce2732845": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "d35081a885bc3d7896bba76cc6f9e0de9fc1b84b64adfb73fc1fb382313be163": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "d63c30d8bcbe4f8f698e2911aab40cbb5b0c97e84bf91f13997625d207ad62c5": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "d64d7b2825b2065ae0f992858e0ecb3459ecfd4d86541d8fc888522e03d14acf": {
    "name": "Conduit (Trovi, VSearch)",
    "type": "adware",
    "source": "objective-see"
   },
+  "d7d158d43eb9a5a23dbc2e86910295a4fc1775cbecc7c990869bd3c2bcc78a1a": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "d852ee72d27509a259c203e61f0487ecf791e7ef5ba315ad3ca70d64f1c27aff": {
    "name": "Flasfa (FlsplyDp)",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "d86769fd981bacca5b8a1d35b8381dd3cb2c9b8e02efb3371b1e5bacd229dafd": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "da22c5d75e2f68afbe2e785c8fd620c632768de8a382f3e8bddbfd3be0740697": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "dbd2e830f45cf6750b623b31e2f3cf3c2b1522b3eb1d25f9425bf093eb1e2ab9": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "dd4e67950158511eb7c3ac1a047b551a08da73416d45c2ce3b0e507b40274840": {
    "name": "LoseLose",
@@ -687,10 +1113,35 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "dfe7f2f2739a01e3db345e7de1310aa272f81882c1621c661d25eba3f98ecae1": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "e283c7d75d73e54541df66dfe56ce0d7af501580ea7fc4e6b05e27cc50324e78": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "e3c60ab3a2d893498e74f87fe313f522a7e29dfcdd9fc64b285c9d935d3d2ae2": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "e5126f74d430ff075d6f7edcae0c95b81a5e389bf47e4c742618a042f378a3fa": {
    "name": "ZuRu",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "e54b0fd59d8541b9ec8a4ad519ba310358d7ba1f6433eff0964f05a246dbeaab": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "e9d0f75faaf0c2785f5706a21813ce5221636a2a3f0dc433108aa4281e287b8d": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "ebecdeac53069c9db1207b2e0d1110a73bc289e31b0d3261d903163ca4b1e31e": {
    "name": "DarthMiner",
@@ -711,6 +1162,11 @@
    "name": "oRat",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "eeebf128e0dbe301ff11500fd086c494cedfad7e0b7583fb93a63a641e573cec": {
+   "name": "macho_eeebf128e0db.bin",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "ef130f1941077ffe383fe90e241620dde771cd0dd496dad29d2048d5fc478faf": {
    "name": "Insekt",
@@ -737,20 +1193,65 @@
    "type": "dropper",
    "source": "objective-see"
   },
+  "f501cb01971be1f5b4b51e730dfab51445c6c21a413f575a495401f219da41d9": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "f5d76324cb8fcae7f00b6825e4c110ddfd6b32db452f1eca0f4cff958316869c": {
    "name": "Mughthesec (Safe Finder, Operator Mac)",
    "type": "adware",
    "source": "objective-see"
+  },
+  "f6ed84d313ceb92fa9a883513fd89ad5d01a80201dffb3d5b70e2f26626da5ba": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "f81b659071b70814a71723ced46b2f298082a2b3600117d2edbb8a9d738bbabe": {
+   "name": "macho_f81b659071b7.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "f88b52fabf1f88979791ecb456bac42d9f38c8fbfa4062d69300388ac443c851": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "f891c619cdbf184a30acbfd3ddf5c8c193a336444b701397efef72859d08d6ba": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "f9ad42a9bd9ade188e997845cae1b0587bf496a35c3bffacd20fefe07860a348": {
    "name": "DazzleSpy",
    "type": "backdoor",
    "source": "objective-see"
   },
+  "f9f698606f346eaa6a01b0b3fc2a3c7fded8132ae7a948d2f690d5955cf6fd51": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "f9ffb15a6bf559773b0df7d8a89d9440819ab285f17a7b0a98626c14164d170f": {
    "name": "Yort",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "fa92c95c424f7b50deca9ba04d893ab977e5b43a0254b6017210c3e41680a74c": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "fb2f617a3e25f5541545579cab16d7a933e522fc346d16c45e6f748101c5a525": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "fb460d56964c4ce264ced8d6c9f6038209c1b724cda747ad5b667303bf8688df": {
+   "name": "EasyShell",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "fe075feef93f8f1a01ac66a75d523ec35b65e224349cd32e75aac9589f8bb2f9": {
    "name": "Macarena",
