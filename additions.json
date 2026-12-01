@@ -1,0 +1,6 @@
+{
+  "_comment": "Entries added by the Pulse team. hashes: SHA-256 of a known-bad file. labels: launchd Label values of known-bad startup items. bundleIds: bundle identifiers of known-bad apps.",
+  "hashes": {},
+  "labels": [],
+  "bundleIds": []
+}

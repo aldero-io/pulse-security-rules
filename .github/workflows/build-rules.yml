@@ -1,0 +1,64 @@
+name: Build rules
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # daily, 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit the new rules
+  id-token: write   # assume the AWS role that publishes to trypulse.studio
+
+concurrency:
+  group: build-rules
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build rules.json from public lists
+        env:
+          ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
+        run: python3 build.py
+
+      - name: Stop if nothing changed
+        id: changed
+        run: |
+          if git diff --quiet -- rules.json; then echo "changed=false" >> "$GITHUB_OUTPUT"; echo "No changes."
+          else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Sign
+        if: steps.changed.outputs.changed == 'true'
+        env:
+          RULES_SIGNING_KEY: ${{ secrets.RULES_SIGNING_KEY }}
+        run: ./sign.sh
+
+      - name: Commit
+        if: steps.changed.outputs.changed == 'true'
+        run: |
+          git config user.name "pulse-rules-bot"
+          git config user.email "pulse-rules-bot@users.noreply.github.com"
+          git add rules.json rules.json.sig
+          git commit -m "Rules $(python3 -c 'import json;print(json.load(open("rules.json"))["version"])')"
+          git push
+
+      # Publishing to trypulse.studio is on once the repo variable AWS_ROLE_ARN names the
+      # role that may write s3://aldero-pulse-web-studio-prod/security/*.
+      - name: AWS credentials
+        if: steps.changed.outputs.changed == 'true' && vars.AWS_ROLE_ARN != ''
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: us-east-1
+
+      - name: Publish to trypulse.studio
+        if: steps.changed.outputs.changed == 'true' && vars.AWS_ROLE_ARN != ''
+        run: |
+          dest=s3://aldero-pulse-web-studio-prod/security
+          # Signature first, so a reader never pairs new rules with an old signature for long.
+          aws s3 cp rules.json.sig "$dest/rules.json.sig" --content-type text/plain --cache-control "max-age=300"
+          aws s3 cp rules.json "$dest/rules.json" --content-type application/json --cache-control "max-age=300"
+          aws cloudfront create-invalidation --distribution-id E39IIQ86WHTC0C --paths "/security/*" > /dev/null

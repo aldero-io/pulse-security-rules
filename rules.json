@@ -1,0 +1,773 @@
+{
+ "format": 1,
+ "version": 202612012008,
+ "generated": "2026-12-01T20:08:33Z",
+ "sources": [
+  "objective-see",
+  "pulse"
+ ],
+ "hashes": {
+  "003a2e2e5d618af62aef7249eaa51b9ef14b61160f37382bac3748a0dbf0b331": {
+   "name": "Bundlore (Buca, CrossRider(?))",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "008cc1f4dcd6db615f7cdf02039aefcff60913e057bbbaeb0fed75a39440f912": {
+   "name": "VSearch (Pirrit)",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "013623e5e50449bbdf6943549d8224a122aa6c42bd3300a1bd2b743b01ae6793": {
+   "name": "Proton (ParticleSmasher)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "03f2591771c4c04d7f69dd0f7e29f012a4836410e9fb2430d880e38feafe2729": {
+   "name": "Clapzok",
+   "type": "virus (poc)",
+   "source": "objective-see"
+  },
+  "06bf4694bb53c4fc09f1304b28798d28eb06ef0bcc79cbec6098b7dd69288506": {
+   "name": "AoboKeylogger (Baoba)",
+   "type": "keylogger",
+   "source": "objective-see"
+  },
+  "0710be16ba8a36712c3cac21776c8846e29897300271f09ba0a41983e370e1a0": {
+   "name": "Careto (Mask)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "0cd8cb2455341e4f0b8094a40a9d25593bd2b8051336d38ebb9858c2431d1123": {
+   "name": "Crisis (Davinci, Morcut)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "0e8269e425123e3b9a8c7adc94fa5ba5e60f934db3eb61f43eeebeb40ad21654": {
+   "name": "SMSSend",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "0ec3b65534ef09f83b3f43d93b015a7a2cc2534c5f7f251400c5227fd1cabad9": {
+   "name": "Calisto",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "11ae97b5418847560a75e60beec470c86a593febd7492f8431dcc94650188e18": {
+   "name": "Xamloader (WeDownload)",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "12af7ae4815e095fd1f6852df07eccaec870c062ffcdf4c0edbe17312da2c37c": {
+   "name": "ClickAgent",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "12f941f43b5aba416cbccabf71bce2488a7e642b90a3a1cb0e4c75525abb2888": {
+   "name": "OceanLotus",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "1448f34fcde1e6d7df000c38a61c3dd6d5fd304f9ad60cadfa3deb875b6b088f": {
+   "name": "WildPressure",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "15af5bbf3c8d5e5db41fd7c3d722e8b247b40f2da747d5c334f7fd80b715a649": {
+   "name": "CrossRAT",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "18e1db7c37a63d987a5448b4dd25103c8053799b0deea5f45f00ca094afe2fe7": {
+   "name": "GMERA",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "1996ddc461861c59034fae84a4db45788d9f3b3e809389d36800d194dab138bd": {
+   "name": "BackTrack",
+   "type": "keylogger",
+   "source": "objective-see"
+  },
+  "1a9a5c797777f37463b44de2b49a7f95abca786db3977dcdac0f79da739c08ac": {
+   "name": "SysJoker",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "1cfa154d0145c1fe059ffe61e7b295c16bbc0e0b0e707e7ad0b5f76c7d6b66d2": {
+   "name": "XcodeSpy",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "1db30d5b2bb24bcc4b68d647c6a2e96d984a13a28cc5f17596b3bfe316cca342": {
+   "name": "XslCmd",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "205f5052dc900fc4010392a96574aed5638acf51b7ec792033998e4043efdf6c": {
+   "name": "FruitFly (Quimitchin)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "273633eee4776aef40904124ed1722a0793e6567f3009cdb037ed0a9d79c1b0b": {
+   "name": "CloudMensis",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "29bb22553c16b32057b30c240b30e2f4fe107d9ccfb6b2d0dbece6f41a2419d6": {
+   "name": "Covid",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "2a06f142d87bd9b66621a30088683d6fcec019ba5cc9e5793e54f8d920ab0134": {
+   "name": "Komplex",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "2a854997a44f4ba7e307d408ea2d9c1d84dde035c5dab830689aa45c5b5746ea": {
+   "name": "XAgent",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "2a9296ac999e78f6c0bee8aca8bfa4d4638aa30d9c8ccc65124b1cbfc9caab5f": {
+   "name": "Gimmick",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "313efd27555f2d024e56d88a31ffda045e0e0d13db868867e416f0330e3ba773": {
+   "name": "ElectrumStealer",
+   "type": "cryto stealer",
+   "source": "objective-see"
+  },
+  "33a244a00dd9095be641299c1710f903a440e26f197344afc5c189ae4a76ea29": {
+   "name": "Tsunami (Kaiten)",
+   "type": "IRC bot",
+   "source": "objective-see"
+  },
+  "34561763c4c43a8811d7eb404f5dee72a17d2fff3e20f458fc6a9247043ecbb6": {
+   "name": "LaoShu",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "35a83f2467d914d113f5430cdbede54ac96a212ed2b893ee9908e6b05c12b6f6": {
+   "name": "OSAMiner",
+   "type": "cryptominer",
+   "source": "objective-see"
+  },
+  "3a9e72b3810b320fa6826a1273732fee7a8e2b2e5c0fd95b8c36bbab970e830a": {
+   "name": "rShell",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "3bb96bfaf492782b38985f4bd6b7e7f9dc22c1332b42bb74b16041298fd31f93": {
+   "name": "WatchCat",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "3ca31b2adb859da61747f8c60c10afddde43b739482aeb104d992ef5764cac7c": {
+   "name": "BadBunny",
+   "type": "worm (poc)",
+   "source": "objective-see"
+  },
+  "3e4bbd21756ae30c24ff7d6942656be024139f8180b7bddd4e5c62a9dfbd8c79": {
+   "name": "LockBit",
+   "type": "ransomware",
+   "source": "objective-see"
+  },
+  "3f12fd85f699797c03304ec636e7cda8966f2a8c12fa311b2b7a26a6f40bc743": {
+   "name": "Pwnet",
+   "type": "miner",
+   "source": "objective-see"
+  },
+  "4131d4737fe8dfe66d407bfd0a0df18a4a77b89347471cc012da8efc93c661a5": {
+   "name": "Dok",
+   "type": "spyware (proxy)",
+   "source": "objective-see"
+  },
+  "41dfab4ade85a7ea2df6f726ea711b60ddac7aa29d77a6bc5654564dec46cef7": {
+   "name": "Wirenet (NetWeirdRC)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "437a6eb61be177eb6c6652049f41d0bc4460b6743bc9222db95b947bfe68f08f": {
+   "name": "Siggen",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "43a929c2059440ea899baf47edcfb3ac764d3e0ef1bf4ba7917618e4821d9cb5": {
+   "name": "iWorkServ (iServices, Krowi)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "458a9ac086116fa011c1a7bd49ac15f386cd95e39eb6b7cd5c5125aef516c78c": {
+   "name": "ChatZum (Okaz, Zako)",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "4863d9a15f3a1ed5dd1f84cf9883eafb6bf2b483c2c6032cfbf0d3caf3cf6dd8": {
+   "name": "GetShell",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "4cd7c5ee322e55b1c1ae49f152629bfbdc2f395e9d8c57ce65dbb5d901f61ac1": {
+   "name": "IPStorm",
+   "type": "botnet",
+   "source": "objective-see"
+  },
+  "4e4383494fc34afd6d0ceb9fb6b91cbdfd2a7ac662b6116c129719e04881d9cf": {
+   "name": "Lamzev (Malez)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "4eaa4caea4ac543516ffc9954a901e8b8e8c623fcce48304ea74d7a74218683b": {
+   "name": "FairyTale",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "4f3003dd2ed8dcb68133f95c14e28b168bd0f52e5ae9842f528d3f7866495cea": {
+   "name": "FinSpy",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "4f829c3b6ef36636da41362cfb1bfd5d682c4cfdce5da595b024d4fb19da56ed": {
+   "name": "Hovdy (AsTHT)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "502a80f81cf39f6c559ab138a39dd4ad5fca697dbca4a62b36527be9e55400f5": {
+   "name": "DoubleFantasy",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "529a659259e1a816d9192aab7b97d0281776ab8ef360d2c6c95e14a03ccda06a": {
+   "name": "SniperSpy",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "52efcfe30f96a85c9c068880c20663db64f0e08346e0f3b59c2e5bbcb41ba73c": {
+   "name": "MacDownloader",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "5337602d8c57f61a72414b27f60e2fd88b36bed264702068179154cfac57e49e": {
+   "name": "MacDefender (MacProtector, MacSecurity)",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "5448c05a8c0764d05519978dcedbff0c33dbfeeeb57c84166c131b878c8b4b6f": {
+   "name": "OOMP (Leap)",
+   "type": "worm",
+   "source": "objective-see"
+  },
+  "5586be30d505216bdc912605481f9c8c7bfd52748f66c5e212160f6b31fd8571": {
+   "name": "MaMi",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "584166fab1760af53fc1e41227555e7d90634dbc1c803c427beba2e27e0a406d": {
+   "name": "Cosmac (iAdware, Macrocosm)",
+   "type": "adware (poc)",
+   "source": "objective-see"
+  },
+  "59539ff9af82c0e4e73809a954cf2776636774e6c42c281f3b0e5f1656e93679": {
+   "name": "Ventir",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "5b7792a16c6b7978fca389882c6aeeb2c792352076bf6a064e7b8b90eace8060": {
+   "name": "Snake",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "5c884be3635eb55ce02e141d6fb07f760b6dbcace54f2217c69f287292ce59f6": {
+   "name": "ElectroRAT",
+   "type": "cryto stealer",
+   "source": "objective-see"
+  },
+  "5cf59f415ee67784227a2e9009ba9b3b3866d28d3d8f2b2c174368e1afc6ef96": {
+   "name": "WeaponX",
+   "type": "rootkit (poc)",
+   "source": "objective-see"
+  },
+  "5d4f4fb2a663f1f79fb96edcd832374304af877938747b5844daacf4beba2427": {
+   "name": "WireLurker (Machook)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "5ea379581cfd7869f3975fdc810f013fd3d37ca24d54138d918fb54672f763ff": {
+   "name": "Jacksbot (jRAT)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "617f7301fd67e8b5d8ad42d4e94e02cb313fe5ad51770ef93323c6115e52fe98": {
+   "name": "MacRansom",
+   "type": "ransomware",
+   "source": "objective-see"
+  },
+  "61c941280e3f49e176361a1696200ab304a7c10b529e418bf14fae0642d18118": {
+   "name": "InstallCore (FlashImitator, IronCore)",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "6614978ab256f922d7b6dbd7cc15c6136819f4bcfb5a0fead480561f0df54ca6": {
+   "name": "XCSSET",
+   "type": "virus",
+   "source": "objective-see"
+  },
+  "664e0a048f61a76145b55d1f1a5714606953d69edccec5228017eb546049dc8c": {
+   "name": "Mokes",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "67279cc27e12309766cf045c2e499a92fe31017acec7586912275f3933cad366": {
+   "name": "Genieo (InstallMac)",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "6b379289033c4a17a0233e874003a843cd3c812403378af68ad4c16fe0d9b9c4": {
+   "name": "Systemd (Demsty)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "6cc0643a400ca4fce6282e6df15a1fcbec948deac9b0a0f1340c5bf5a5d908d3": {
+   "name": "PokerStealer (CorPref)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "6e22a1d9f931ac1c026f5ac953d88e84f507a9ca51dfd089f4f2539ce4369cb8": {
+   "name": "MacInstaller",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "70454f1794ee4626a9d70f58aa570bca14da1c40432a2dd1bec5f51b0efcc13f": {
+   "name": "GravityRAT",
+   "type": "backdroor",
+   "source": "objective-see"
+  },
+  "70d33519281fa5ffda7e40ef4b14a4014a13268a337e7e3c67f2f34944b6b0e6": {
+   "name": "MacKeeper",
+   "type": "adware/pup",
+   "source": "objective-see"
+  },
+  "73db41f31814c1a73548d0f1eefe03aaa789f09dc9a40279d64cca2dfb0e9817": {
+   "name": "InstallCap",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "7593ec1357315431b04a17a55f01bd1295ca4b00ce8b910f8854a7e414e8f2cc": {
+   "name": "KeySteal",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "7a52d986cfab16abd0c6197a3c1f10299124c1c8738a148898591bc8a717b29a": {
+   "name": "AppleJeus",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "7aa15bd505a240a8bf62735a5389a530322945eec6ce9d7b6ad299ca33b2b1b0": {
+   "name": "AdWind",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "7de99c3d66358724f73941d95e76bb6c6d34df3f751b146ced4b8fc6270387ed": {
+   "name": "Tored",
+   "type": "bot (poc)",
+   "source": "objective-see"
+  },
+  "7f32fdcaefee42f93590f9490ab735ac9dfeb22a951ff06d721145baf563d53b": {
+   "name": "CoinThief",
+   "type": "bitcoin stealer",
+   "source": "objective-see"
+  },
+  "8029e7b12742d67fe13fcd53953e6b03ca4fa09b1d5755f8f8289eac08366efc": {
+   "name": "TinyShell",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "81c4276f2e3c0ed456b08402a6a5b63d0cad68220b7a3275b3cbf0ba73faaa21": {
+   "name": "XLoader",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "83e4e13561e93ecbab350b0b8b2f3634f95185fb31876c1282521ba5747af92f": {
+   "name": "Inqtana (Niqtana)",
+   "type": "worm (poc)",
+   "source": "objective-see"
+  },
+  "83e8eed911211eb45e09b7f9a5862ed0c01712cc4d922b510d2e9bf74b686bce": {
+   "name": "MacSpy",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "852ff1b97c1155fc28b14f5633a17de02dcace17bdc5aadf42e2f60226479eaf": {
+   "name": "Shlayer",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "868926dc8773abddb806327b3ca9928e9d76a32abd273ea16ed73f4286260724": {
+   "name": "DevilRobber",
+   "type": "spyware/miner",
+   "source": "objective-see"
+  },
+  "8886e98ba9d80f4fe02e8d6a95909cab71266ba40a74dbb93b7fcea9563880b2": {
+   "name": "MacSweeper",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "896c863de42f4ec63a53657ecc5cfbcc780ac60149564e1be40e3899851571bb": {
+   "name": "Eleanor",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "899e66ede95686a06394f707dd09b7c29af68f95d22136f0a023bfd01390ad53": {
+   "name": "Dacls",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "89e5b8208daf85f549d9b7df8e2a062e47f15a5b08462a4224f73c0a6223972a": {
+   "name": "EvilOSX",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "8cd9110b7f35e9f344afc6c7af59b63d415be1e20773af7e2764c36147e789fd": {
+   "name": "PSides",
+   "type": "",
+   "source": "objective-see"
+  },
+  "8d56d09650ebc019209a788b2d2be7c7c8b865780eee53856bafceffaf71502c": {
+   "name": "FlashBack",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "8da09fec9262d8bbeb07c4e403d1da88c04393c8fc5db408e1a3a3d86dddc552": {
+   "name": "Dockster",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "8f1938d082393713539abb9dfa8bfde8e1a09721f622e6e597d4560219ffca0d": {
+   "name": "PPMiner",
+   "type": "",
+   "source": "objective-see"
+  },
+  "8f4f937f78749c2c9e93d8c9b2b8eb1534e065ff9995c196da96d480a1d61418": {
+   "name": "KitM (FileSteal, HackBack, Kitmos)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "8f5d8748a66e7b54aeaafc1b65b974db31fe8403c9d39b187fd54943c6d97d98": {
+   "name": "PintSized",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "919d049d5490adaaed70169ddd0537bfa2018a572e93b19801cf245f7fd28408": {
+   "name": "Hydromac",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "9469c1afe1a2031f082de610b026b5ed46fbbdd51a23871935034fdcc4086f45": {
+   "name": "Qhost (HostMod)",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "979c6de81cc0f4e0a770f720ab82e8c727a2d422fe6179684b239fe0dc28d86c": {
+   "name": "FkCodec (Codecm, Vinstaller)",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "9812152828862aa4b906049e83017fa02dea27e76b2543a7121ac259cafea722": {
+   "name": "iWorm",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "9ba02f8a985ec1a99ab7b78fa678f26c0273d91ae7cbe45b814e6775ec477598": {
+   "name": "NukeSped",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "a4d8367dc2df3a8539b9baf8ee48d09f5a8e9f9d2d58431909de0bb0816464a0": {
+   "name": "GoPhoto",
+   "type": "adware/pup",
+   "source": "objective-see"
+  },
+  "a771a1271c388f1ee0e5ae7076b22b4edec2a9509bdbe23ade6a6ad368bc4435": {
+   "name": "IceFog (PrxlA)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "a899a7d33d9ba80b6f9500585fa108178753894dfd249c2ba64c9d6a601c516b": {
+   "name": "LamePyre",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "a9c860f8d98c19e4d3af774478407f9b65a2f6cf6ab1ab8beadee1374e4b8025": {
+   "name": "Elite Keylogger",
+   "type": "keylogger",
+   "source": "objective-see"
+  },
+  "aa890868e1888be4e515be2dc11eca546e1c9dea40b09a01e1408f25b42e5733": {
+   "name": "PerfectKeylog (Blazing Keylogger)",
+   "type": "keyloggger",
+   "source": "objective-see"
+  },
+  "ae00bcacc5947754b018b043d3fa746caca850fe0715d5ea47ba94df58171690": {
+   "name": "FakeFileOpener",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "ae2390d8f49084ab514a5d2d8c5fd2b15a8b8dbfc65920d8362fe84fbe7ed8dd": {
+   "name": "RealTimeSpy",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "af7c395426649c57e44eac0bb6c6a109ac649763065ff5b2b23db71839bac655": {
+   "name": "GreenLambert",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "b07a8eb99c448c3981e5dcce5145e8feb99163ac74348a513a9002905346d166": {
+   "name": "MineSteal",
+   "type": "password stealer",
+   "source": "objective-see"
+  },
+  "b0ac156a6da66af84511438580a392608d4268f6f74caa32af6d693cbbeba0ab": {
+   "name": "Renepo (Opener)",
+   "type": "worm",
+   "source": "objective-see"
+  },
+  "b104cfd2f826400eb9d8d5a81941ae270ed54b62ebfb9893fc474185b717dd60": {
+   "name": "Rubyilyn",
+   "type": "rootkit (poc)",
+   "source": "objective-see"
+  },
+  "b117f042fe9bac7c7d39eab98891c2465ef45612f5355beea8d3c4ebd0665b45": {
+   "name": "Pymafka",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "b1425160855d359c8e237196e36ec9e61ee495dae9ae1fe27848835f013f34ab": {
+   "name": "Spigot",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "b1e52289977e72ef905e07cbec8a7fbb72706fd2450aadb90acaf5377c0be8ef": {
+   "name": "Revir (Imuller)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "b34738e181a6119f23e930476ae949fc0c7c4ded6efa003019fa946c4e5b287a": {
+   "name": "EvilQuest",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "b42dc4c261220df991da8c91cc20a857c6baf902d2af62a092fb8937c81ef04a": {
+   "name": "MacKontrol (MacControl, Tibet)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "b5a572493e7e547d20d2532efdb8eb92e6f4230be73f72b8d7a4c50e29d0a1b1": {
+   "name": "Cowhand",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "b5e6e8ff57d66512feec1790a0494c198be39dafd720c354c7b760d5edd9ca7d": {
+   "name": "Yontoo",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "bb38c8255da8daf088dec2cfcf0ac1332f33a0d8d26ab7076c3bda103a45cc31": {
+   "name": "KoobFace (Boonana)",
+   "type": "worm",
+   "source": "objective-see"
+  },
+  "c0a0c4ca87d1f6b4be7f5f549fce531fbf0df871cc9f1eb38aa12a8273ad7e81": {
+   "name": "MacVX",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "c20980d3971923a0795662420063528a43dd533d07565eb4639ee8c0ccb77fdf": {
+   "name": "Coldroot",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "c3f32ba569ce3b3c8901d1bb537363317df36c42557e6a5ee4e07fd8ee7956a9": {
+   "name": "Lamadai (Olyx, PubSab, SabPub)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "c4b6845e50fd4dce0fa69b25c7e9f7d25e6a04bbca23c279cc13f8b274d865c7": {
+   "name": "CallMe",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "c6f0284d3449fa1e5c463b8076df5bf7d02db79521d5c141f409cdf37045cf5d": {
+   "name": "Puper (DNSChanger, Jahlav, RSPlug-F)",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "c7dd06b20b64b64d3b155b6b77c2778a08ef6a6c0396d7537af411258e57af1e": {
+   "name": "SilverSparrow",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "c7dffe91c979646e405fb5ed07bc1eca3319df02af3b55e739c082656da0bd6b": {
+   "name": "Gopher",
+   "type": "ransomware (poc)",
+   "source": "objective-see"
+  },
+  "c85c6857f28e9e50288b83d4bd372d48d817f3e87463c4d86493307fdfc21e3a": {
+   "name": "Janicab",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "c9c7c7f1afa1d0760f63d895b8c9d5ab49821b2e4fe596b0c5ae94c308009e89": {
+   "name": "FileCoder",
+   "type": "ransomware",
+   "source": "objective-see"
+  },
+  "ced05b1f429ade707691b04f59d7929961661963311b768d438317f4d3d82953": {
+   "name": "Dummy",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "ceebf77899d2676193dbb79e660ad62d97220fd0a54380804bc3737c77407d2f": {
+   "name": "WindTail",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "cf036e0025ea785367198c7bfdc6aeef3106775fa5a7fb21ad17843a2abe3929": {
+   "name": "CrateDepression",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "cf5edcff4053e29cb236d3ed1fe06ca93ae6f64f26e25117d68ee130b9bc60c8": {
+   "name": "CDDS (MacMa)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "d15a51bb1a88a8906a997a0d4c0d3fb35ddd64b722af23120600eeea989ecef9": {
+   "name": "CpuMeaner",
+   "type": "cryptominer",
+   "source": "objective-see"
+  },
+  "d19b903adbd0f8c119d0d8f25b194bdd24b737357a517f23ca5cdc6c75b35038": {
+   "name": "FileCoder (FindZip, Patcher)",
+   "type": "ransomware",
+   "source": "objective-see"
+  },
+  "d1a0c589b3ac33626d47156aaa938be92ba3d6f889de5a6f62d4afe0ac2cf65a": {
+   "name": "BlackHole (Musminim)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "d1ac55a4e610380f0ab239fcc1c5f5a42722e8ee1554cba8074bbae4a5f6dbe1": {
+   "name": "KeRanger",
+   "type": "ransomware",
+   "source": "objective-see"
+  },
+  "d64d7b2825b2065ae0f992858e0ecb3459ecfd4d86541d8fc888522e03d14acf": {
+   "name": "Conduit (Trovi, VSearch)",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "d852ee72d27509a259c203e61f0487ecf791e7ef5ba315ad3ca70d64f1c27aff": {
+   "name": "Flasfa (FlsplyDp)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "dd4e67950158511eb7c3ac1a047b551a08da73416d45c2ce3b0e507b40274840": {
+   "name": "LoseLose",
+   "type": "file destroyer (poc)",
+   "source": "objective-see"
+  },
+  "defe0f3c8b0bc220e7bbe3fce6f82e8facb375751c19f37d9bdcbb2b0364a643": {
+   "name": "OpinionSpy (Premier Opinion)",
+   "type": "adware/backdoor",
+   "source": "objective-see"
+  },
+  "df4321cdbb22515b778b258bddbedb7d8dc8005e333b6a76be9bd9c0e54b3b17": {
+   "name": "Leverage (FlashyComposer)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "e5126f74d430ff075d6f7edcae0c95b81a5e389bf47e4c742618a042f378a3fa": {
+   "name": "ZuRu",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "ebecdeac53069c9db1207b2e0d1110a73bc289e31b0d3261d903163ca4b1e31e": {
+   "name": "DarthMiner",
+   "type": "miner",
+   "source": "objective-see"
+  },
+  "ed9dbad0a9707b070ca5b577448b585b9bbcd17ea2da907a077ecb7711dbd29d": {
+   "name": "HellRaiser (Brutal, HellRTS, PinHead)",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "ede858683267c61e710e367993f5e589fcb4b4b57b09d023a67ea63084c54a05": {
+   "name": "CookieMiner",
+   "type": "cryptominer, backdoor",
+   "source": "objective-see"
+  },
+  "ee07dfd6443af8f20f5f11effb9cbcec07e125697a28aee78718caeed17f1407": {
+   "name": "oRat",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "ef130f1941077ffe383fe90e241620dde771cd0dd496dad29d2048d5fc478faf": {
+   "name": "Insekt",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "f10dbe68153292426fa5d0598c210da1ab97d1f34e62e28cd5bb1c1d18011019": {
+   "name": "CreativeUpdate",
+   "type": "cryptominer",
+   "source": "objective-see"
+  },
+  "f261815905e77eebdb5c4ec06a7acdda7b68644b1f5155049f133be866d8b179": {
+   "name": "HiddenLotus",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "f2c974debe4278bf1762326ca807326098e4c85aad1e004abd0482e2fafa430a": {
+   "name": "Mabouia",
+   "type": "ransomware (poc)",
+   "source": "objective-see"
+  },
+  "f4f45e16dd276b948dedd8a5f8d55c9e1e60884b9fe00143cb092eed693cddc4": {
+   "name": "EvilEgg",
+   "type": "dropper",
+   "source": "objective-see"
+  },
+  "f5d76324cb8fcae7f00b6825e4c110ddfd6b32db452f1eca0f4cff958316869c": {
+   "name": "Mughthesec (Safe Finder, Operator Mac)",
+   "type": "adware",
+   "source": "objective-see"
+  },
+  "f9ad42a9bd9ade188e997845cae1b0587bf496a35c3bffacd20fefe07860a348": {
+   "name": "DazzleSpy",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "f9ffb15a6bf559773b0df7d8a89d9440819ab285f17a7b0a98626c14164d170f": {
+   "name": "Yort",
+   "type": "backdoor",
+   "source": "objective-see"
+  },
+  "fe075feef93f8f1a01ac66a75d523ec35b65e224349cd32e75aac9589f8bb2f9": {
+   "name": "Macarena",
+   "type": "virus (poc)",
+   "source": "objective-see"
+  },
+  "fe3700a52e86e250a9f38b7a5a48397196e7832fd848a7da3cc02fe52f49cdcf": {
+   "name": "CoinMiner",
+   "type": "cryptominer",
+   "source": "objective-see"
+  },
+  "feafe385e23c3a1a5f6f1866da7db6d235196ea7c87423f9771d54277952c056": {
+   "name": "Keydnap",
+   "type": "backdoor",
+   "source": "objective-see"
+  }
+ },
+ "labels": [],
+ "bundleIds": []
+}
