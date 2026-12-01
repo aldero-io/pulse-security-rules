@@ -45,17 +45,18 @@ jobs:
           git commit -m "Rules $(python3 -c 'import json;print(json.load(open("rules.json"))["version"])')"
           git push
 
+      # A manual run republishes the current files even when nothing changed.
       # Publishing to trypulse.studio is on once the repo variable AWS_ROLE_ARN names the
       # role that may write s3://aldero-pulse-web-studio-prod/security/*.
       - name: AWS credentials
-        if: steps.changed.outputs.changed == 'true' && vars.AWS_ROLE_ARN != ''
+        if: (steps.changed.outputs.changed == 'true' || github.event_name == 'workflow_dispatch') && vars.AWS_ROLE_ARN != ''
         uses: aws-actions/configure-aws-credentials@v4
         with:
           role-to-assume: ${{ vars.AWS_ROLE_ARN }}
           aws-region: us-east-1
 
       - name: Publish to trypulse.studio
-        if: steps.changed.outputs.changed == 'true' && vars.AWS_ROLE_ARN != ''
+        if: (steps.changed.outputs.changed == 'true' || github.event_name == 'workflow_dispatch') && vars.AWS_ROLE_ARN != ''
         run: |
           dest=s3://aldero-pulse-web-studio-prod/security
           # Signature first, so a reader never pairs new rules with an old signature for long.
