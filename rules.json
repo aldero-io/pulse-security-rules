@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 202612051541,
- "generated": "2026-12-05T15:41:19Z",
+ "version": 202612061543,
+ "generated": "2026-12-06T15:43:37Z",
  "sources": [
   "objective-see",
   "malwarebazaar",
@@ -22,6 +22,11 @@
    "name": "Proton (ParticleSmasher)",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "013745599982d2218885442386bda630a9e0950bb1c509f3b14d5dcc5441d06d": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "037b0aac4c63f368692492b6a33a3e2498e5acf22015190d3ee2e25cbb69c824": {
    "name": "VShell",
@@ -45,11 +50,6 @@
   },
   "0759dc50bf1143908a186d609bf055e7d3fdd8745d99bc191d67233ac078632a": {
    "name": "SNOWLIGHT",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "0ccd994fed250f4f99d1e6850ad6f4da58790966756f8006da68b0d3d1f1a04f": {
-   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -93,6 +93,11 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "15a76f4bb9f343affabad5369083427b6c0d4457e0f68b8e9d7a5313e012c35b": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "15af5bbf3c8d5e5db41fd7c3d722e8b247b40f2da747d5c334f7fd80b715a649": {
    "name": "CrossRAT",
    "type": "backdoor",
@@ -103,8 +108,8 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "19351fb1380fcd8c54502e262a139d5b2e6669971e11c28f434a08a31c006724": {
-   "name": "VShell",
+  "18f8a9d3f81213587e4afa1b4462763deacee6597bdaf86ea51479721f605d16": {
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -113,20 +118,15 @@
    "type": "keylogger",
    "source": "objective-see"
   },
-  "1a4352db0e26c25c383924a47ef6162b2e81ef9855e1ee7848ee8f85a6577f1e": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "1a74bbe030222abe84dd68483bf382b3fe9a712118919eb006bdf60c87b06f62": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "1a9a5c797777f37463b44de2b49a7f95abca786db3977dcdac0f79da739c08ac": {
    "name": "SysJoker",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "1b9b2326fa43dba7055c0efcea23668433b4898b4e157ec2e9fae3ed1f77a5f0": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "1cfa154d0145c1fe059ffe61e7b295c16bbc0e0b0e707e7ad0b5f76c7d6b66d2": {
    "name": "XcodeSpy",
@@ -138,13 +138,28 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "1dccd851525dce9c4092addff075d6a675e2acb873e3cb6b6ca0cdc407c52d61": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "205f5052dc900fc4010392a96574aed5638acf51b7ec792033998e4043efdf6c": {
    "name": "FruitFly (Quimitchin)",
    "type": "backdoor",
    "source": "objective-see"
   },
+  "20d0af22fe72dd3ec468d79017de3632c1540e145602b09c3c77182d889a6be0": {
+   "name": "20d0af22fe72dd3ec468d79017de3632c1540e145602b09c3c77182d889a6be0.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "2654b27c1dcafcf9b0e66697781a69a22c24d8003e1df000887f1f78d9e29c79": {
    "name": "darwin_arm64",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "268e714897c4cfa3d1b890617c8bc4c0342348a1537ae514e6231701c2583b28": {
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -153,15 +168,15 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "2843b004386a752829cd1f1e727163df76a6d75dba76f20ac1ce4a4e3448430a": {
+   "name": "VShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "29bb22553c16b32057b30c240b30e2f4fe107d9ccfb6b2d0dbece6f41a2419d6": {
    "name": "Covid",
    "type": "backdoor",
    "source": "objective-see"
-  },
-  "29d8cf1839ed143989542759c12308142a0592e153fabab4b9b23d7fe2b5c02e": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "2a06f142d87bd9b66621a30088683d6fcec019ba5cc9e5793e54f8d920ab0134": {
    "name": "Komplex",
@@ -178,18 +193,18 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "2c362388d2e1dc2a36bee3853a588bc84a634e00beb5be3a109114062ba58b4e": {
-   "name": "SNOWLIGHT",
+  "2afd6cfb9705272ca32c2ecb0434c7aeb1765993d6342844ad02dd4ee67af459": {
+   "name": "2afd6cfb9705272ca32c2ecb0434c7aeb1765993d6342844ad02dd4ee67af459.bin",
    "type": "",
    "source": "malwarebazaar"
   },
   "2d5a16b9d87f3ee7f140661c2c1da160bb8fcac49c90a401f84d08512680b5ee": {
-   "name": "darwin_arm64",
+   "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
-  "2f69cd3791da5f39b12e853039d3d3e0b60968c41ec868f8357ab9545a8c0cf5": {
-   "name": "AMOS",
+  "30141fbec808b3c3b61a017a49399c574f2aed65802a9ac4df7a57af483884c4": {
+   "name": "SNOWLIGHT",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -208,11 +223,6 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "345b234b5c5f75470eb3ae4de3ff4a15adc288dd6ad451cc9058b3065d2459a4": {
-   "name": "AMOS",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "35a83f2467d914d113f5430cdbede54ac96a212ed2b893ee9908e6b05c12b6f6": {
    "name": "OSAMiner",
    "type": "cryptominer",
@@ -228,6 +238,16 @@
    "type": "",
    "source": "malwarebazaar"
   },
+  "39dd57cc50cb83c8d03a12543d53515bb0f5e057120846c86047159cf1b2c244": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "3a1ef9d0cc9efbec67f9c9d31318bc7208b0ce98c2ae067896587e9ae3d504eb": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "3a9e72b3810b320fa6826a1273732fee7a8e2b2e5c0fd95b8c36bbab970e830a": {
    "name": "rShell",
    "type": "backdoor",
@@ -238,12 +258,17 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "3c662fb05b863d5aee009409af7dcc7279e468e240069b624737cb87237b3d61": {
+   "name": "3c662fb05b863d5aee009409af7dcc7279e468e240069b624737cb87237b3d61.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "3ca31b2adb859da61747f8c60c10afddde43b739482aeb104d992ef5764cac7c": {
    "name": "BadBunny",
    "type": "worm (poc)",
    "source": "objective-see"
   },
-  "3df1a8983c098ff54d9f5d80d03b2a4732a98d2ff5e40e980da910738b67343e": {
+  "3e327ad58e7738129e41ded156d204fe655cee7e7e163232ee4b4303f26aec8c": {
    "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
@@ -283,6 +308,11 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "45232ead1953a2d1e20116f28c71f75217bb84c51a53ac29e1438092c92d6cba": {
+   "name": "VShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "458a9ac086116fa011c1a7bd49ac15f386cd95e39eb6b7cd5c5125aef516c78c": {
    "name": "ChatZum (Okaz, Zako)",
    "type": "adware",
@@ -293,18 +323,23 @@
    "type": "",
    "source": "malwarebazaar"
   },
-  "46a8577c21df8cc851f92fc05cba369f57157465e6360b892e3bd7ccd209ddcd": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "4863d9a15f3a1ed5dd1f84cf9883eafb6bf2b483c2c6032cfbf0d3caf3cf6dd8": {
    "name": "GetShell",
    "type": "backdoor",
    "source": "objective-see"
   },
-  "4b67093198c563b07640745839b67bf3d2340cb8bb107e5ad033fcbe22161bfd": {
+  "48ae14001241885e9aa3223508b1cd382df884c569c5fc9cc0a8ca67e9d64f64": {
    "name": "VShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "48ef6835a2672bddc7b9feeae7d9b3a5997d5eea476ef61b266be8bd50717c52": {
+   "name": "macho_48ef6835a267.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "4aec2a47f1db0782e341d435f71bcf5ad84620f6f6d7dffa89b4a6469001eabb": {
+   "name": "SNOWLIGHT",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -313,7 +348,7 @@
    "type": "botnet",
    "source": "objective-see"
   },
-  "4d2b3ee1309c783c8d3a64d18de512cf868a265c0ea8618b541ad89b8196b7fa": {
+  "4ddb920bcedb6822972aefe590be092bffaa1c80a6da5587eb175578e2f78d7b": {
    "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
@@ -322,11 +357,6 @@
    "name": "Lamzev (Malez)",
    "type": "backdoor",
    "source": "objective-see"
-  },
-  "4e73f4f9eb4b675b6ebb7fdfd92f253047e739a515f5c0ecd0556c4647a9b945": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "4eaa4caea4ac543516ffc9954a901e8b8e8c623fcce48304ea74d7a74218683b": {
    "name": "FairyTale",
@@ -378,28 +408,13 @@
    "type": "worm",
    "source": "objective-see"
   },
-  "54e3783f08c54b6a4484c16c0ac84e85bc22e117b540f365fa298dfd4306a102": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "5586be30d505216bdc912605481f9c8c7bfd52748f66c5e212160f6b31fd8571": {
    "name": "MaMi",
    "type": "adware",
    "source": "objective-see"
   },
-  "56bc869fdf13c3270b02818d8a0fd4b26cb0b26206918b6ef71c24e8639d09a2": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "573adfc01d2e6f47db44037716a2e648bc94eb20bca09980182fa3bc2992ba02": {
    "name": "darwin_arm64",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "57f49868d8e50c2ea92dc7815334deee83912d68f4af8fbda1f7eae43f838eb2": {
-   "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -418,20 +433,25 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "5b03b6d64e4b27e6a7cdbf164ebb7654983ff6d7cd7c5141a017bc6e54fca108": {
+   "name": "5b03b6d64e4b27e6a7cdbf164ebb7654983ff6d7cd7c5141a017bc6e54fca108.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "5b7792a16c6b7978fca389882c6aeeb2c792352076bf6a064e7b8b90eace8060": {
    "name": "Snake",
    "type": "backdoor",
    "source": "objective-see"
   },
-  "5c0865ec22fba2749ca2ee44f962f747b2a2d7d8188ade753031aee8bd67bff2": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "5c884be3635eb55ce02e141d6fb07f760b6dbcace54f2217c69f287292ce59f6": {
    "name": "ElectroRAT",
    "type": "cryto stealer",
    "source": "objective-see"
+  },
+  "5cd648be4688a7eaff1ff0664c2832e77011af714dcd79eaa9fb98c60d0df873": {
+   "name": "VShell",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "5cf59f415ee67784227a2e9009ba9b3b3866d28d3d8f2b2c174368e1afc6ef96": {
    "name": "WeaponX",
@@ -442,11 +462,6 @@
    "name": "WireLurker (Machook)",
    "type": "backdoor",
    "source": "objective-see"
-  },
-  "5d721fb249c0e543d90d780fdf2a9e1a91c3151baf76fa73dd8999b4b6e6fcc5": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "5ea379581cfd7869f3975fdc810f013fd3d37ca24d54138d918fb54672f763ff": {
    "name": "Jacksbot (jRAT)",
@@ -468,12 +483,17 @@
    "type": "adware",
    "source": "objective-see"
   },
+  "6276c43efde1005ba67827c03bd632053c49e687cb33cc901b5a4a0644cd80ab": {
+   "name": "SNOWLIGHT",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "65067c6aeec5a432e17ec1ae2454db53b06506d930aaa13be777551733304b1c": {
    "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
-  "6561c11d482b8627eeb5ef5724b2f32f8374532d38e3bd8f5f95cb8f276b696d": {
+  "65ab39936b3ec978573a07abff11d390850f6b61ce0c846af010a50341e5d060": {
    "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
@@ -493,13 +513,13 @@
    "type": "adware",
    "source": "objective-see"
   },
-  "680cf481ffdad1da32c690da0e54334817bf2ef0ba9b3d3adf9bcca05823a90b": {
+  "68112aee76941c6fec6a945fa903881e6db12ff2d0ce4c783eb6a9b71caa2390": {
    "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
   "6b0429502a929b60b75447c2c64f9895dccbaef1adb264735a529c6b93b95627": {
-   "name": "darwin_arm64",
+   "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -513,20 +533,10 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "6d3b5fe4c1548a2ea5d38b5eeaa7ee9c338885c01ec17b4e3d3e21c86af09b46": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "6e22a1d9f931ac1c026f5ac953d88e84f507a9ca51dfd089f4f2539ce4369cb8": {
    "name": "MacInstaller",
    "type": "adware",
    "source": "objective-see"
-  },
-  "702ceac2c5289be0cf45d3bac6b6b9d929898cfde108de2e9da9cc86254c4f29": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "70454f1794ee4626a9d70f58aa570bca14da1c40432a2dd1bec5f51b0efcc13f": {
    "name": "GravityRAT",
@@ -543,11 +553,6 @@
    "type": "adware/pup",
    "source": "objective-see"
   },
-  "72decdde05cd1163d6bb105633c081696e87ff0bfbbc3799eec187005a17f4a1": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "73db41f31814c1a73548d0f1eefe03aaa789f09dc9a40279d64cca2dfb0e9817": {
    "name": "InstallCap",
    "type": "adware",
@@ -557,6 +562,21 @@
    "name": "KeySteal",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "76ead2b7aeae0c3865ea28797d61e5be5d23b5e034f06c0ee7725433673cc74f": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "775f23d3bd0180d5904f05ed29b72d8dfa4fb2e7401ac982bd6ee860ef4343c1": {
+   "name": "SNOWLIGHT",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "78642c461ed5447adfd63df670e79e90c2e66c0c54023cdd0056488b0909af9d": {
+   "name": "macho_78642c461ed5.bin",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "7a52d986cfab16abd0c6197a3c1f10299124c1c8738a148898591bc8a717b29a": {
    "name": "AppleJeus",
@@ -573,15 +593,20 @@
    "type": "",
    "source": "malwarebazaar"
   },
+  "7cdfc94d327cfaa60c794e58a9ff2ecb9f31638026a675d005e34d36c931d9cd": {
+   "name": "SNOWLIGHT",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "7d9e38e9e0820f232b87449260cf7c93a9fea514f7ac41b20e00e035299af9af": {
+   "name": "VShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "7de99c3d66358724f73941d95e76bb6c6d34df3f751b146ced4b8fc6270387ed": {
    "name": "Tored",
    "type": "bot (poc)",
    "source": "objective-see"
-  },
-  "7e4dbd67d6b32a6ee43fd6702209028363df09e26d97a197640ffd4ec26fbccf": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "7e5214b94352dcad306db0437c57fd453f743eec1ebe25bcccb4a0902c152304": {
    "name": "AMOS",
@@ -598,15 +623,15 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "80f2315535d2f99e2af93fc60c7789664f0b5b3e2059c0b123af7138cdf526f7": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "81c4276f2e3c0ed456b08402a6a5b63d0cad68220b7a3275b3cbf0ba73faaa21": {
    "name": "XLoader",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "82a92b07c2ee9285fe7b11aae8f0fed1a2f954f371b748a8d05282e31002bf99": {
+   "name": "macho_82a92b07c2ee.bin",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "8373b2f40088221084f1951c868b02edd018c460f0ff79f466c2732ce5dc27aa": {
    "name": "SNOWLIGHT",
@@ -628,8 +653,8 @@
    "type": "adware",
    "source": "objective-see"
   },
-  "863192afcb5105a89ef7e0bfa6f07b55709a46410201b089fc335ff801e4ad44": {
-   "name": "AMOS",
+  "859311a284e760df2544e3e72a1deeca345ab522a6b401ab82c94be27519720a": {
+   "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -703,8 +728,13 @@
    "type": "",
    "source": "malwarebazaar"
   },
-  "90dfad3e0c765312064bb082f41adc4e12dcfb868af8b4317641814c8694d01d": {
-   "name": "VShell",
+  "903bbad03ab949bea940012ebed04e9bd3be86d6c2680e8077e76d41ebd96d38": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "90ea506490e25f8d26c7af72e0a35b28086fb59614fc66479dd6e20ae06a4181": {
+   "name": "90ea506490e25f8d26c7af72e0a35b28086fb59614fc66479dd6e20ae06a4181.bin",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -728,15 +758,20 @@
    "type": "",
    "source": "malwarebazaar"
   },
-  "92172abbc0423c3a8e4d4de4e1f2bbd5b3cbfa6ca790b89ab9855a0034510914": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "9469c1afe1a2031f082de610b026b5ed46fbbdd51a23871935034fdcc4086f45": {
    "name": "Qhost (HostMod)",
    "type": "adware",
    "source": "objective-see"
+  },
+  "95a9d0265a6a38513d3aa00af8958a1d519954b2eee4de02858f7e6df3584139": {
+   "name": "VShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "95fec95ce8d72d37e45908f431ca3d922cbf15db535f220e3d902b2c1f881752": {
+   "name": "VShell",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "979c6de81cc0f4e0a770f720ab82e8c727a2d422fe6179684b239fe0dc28d86c": {
    "name": "FkCodec (Codecm, Vinstaller)",
@@ -748,13 +783,8 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "99ec245719daf67ed8de0529da18ac4e75ecacb94d56c5f9ae0ecd059f1b658c": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "9b2041ac2d4308d68da655ecdeca87cac4c0ae8c3f7620d1fb418a643cedca79": {
-   "name": "VShell",
+  "9ab55c8495998236fdc635bc83153b2ff1cd314ada1e0cf889194b12eb247211": {
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -769,7 +799,7 @@
    "source": "malwarebazaar"
   },
   "a0e088a68bfadad740b81363ba9119ae516656be8a820f4f11f313b7bed3c094": {
-   "name": "darwin_amd64",
+   "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -794,7 +824,7 @@
    "source": "objective-see"
   },
   "aa535af6f6bdae9858a5f054d883043995209259a31ca1eb0539abf3728506d2": {
-   "name": "darwin_amd64",
+   "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -803,13 +833,8 @@
    "type": "keyloggger",
    "source": "objective-see"
   },
-  "aac1cbd31b3787d325a59258e16ba31be13d4e3ac0649e1eed30299ac90d86ae": {
-   "name": "AMOS",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "ab073085e2b5c4f1413cd04032626fb85685ed967e91bdc5f452af1f1792299b": {
-   "name": "darwin_amd64",
+   "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -863,23 +888,13 @@
    "type": "adware",
    "source": "objective-see"
   },
-  "b1c9b1f2205f10a9b95723b1930abd60655ee32cceb742b6083fdc2416e5c9c0": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "b1e52289977e72ef905e07cbec8a7fbb72706fd2450aadb90acaf5377c0be8ef": {
    "name": "Revir (Imuller)",
    "type": "backdoor",
    "source": "objective-see"
   },
-  "b25f070a00bf6aa53e5a57b5b63f34a1f11952754c1ab8d08815c63705ebea23": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "b28d779e17138930bca5c345b9f37f7e2b8b81c15729f3e6582ef50b427e40e9": {
-   "name": "darwin_amd64",
+   "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -893,6 +908,11 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "b45abf9ed65518e0d7da22b8cd28b8e87f4bcd910ed141a1b475a937e9f1ff25": {
+   "name": "SNOWLIGHT",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "b5a572493e7e547d20d2532efdb8eb92e6f4230be73f72b8d7a4c50e29d0a1b1": {
    "name": "Cowhand",
    "type": "backdoor",
@@ -903,13 +923,13 @@
    "type": "adware",
    "source": "objective-see"
   },
-  "b8e5048813ee7a73e9267204d4b4b7dfc610e1e10cd49c025d16f561eab48a80": {
-   "name": "AMOS",
+  "b6fb99589ce2ae4df5c43fc238cf6c5ab48bac8c12d33ded04f96fe6e198d558": {
+   "name": "macho_b6fb99589ce2.bin",
    "type": "",
    "source": "malwarebazaar"
   },
-  "b9fcad2da07c35176ed9fd417d828605855c77cbab4e08950bb5e3424cf1ea25": {
-   "name": "VShell",
+  "b8e5048813ee7a73e9267204d4b4b7dfc610e1e10cd49c025d16f561eab48a80": {
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -918,13 +938,8 @@
    "type": "worm",
    "source": "objective-see"
   },
-  "bb4d204fc0d62a5b4870ce5e9eecb68e36b342cdc6b6b838803ba59603182496": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "bb543b043d3f985a83f5fc0de06798fc027561fe54cca0c7d4f21cdb03dc4fe6": {
-   "name": "VShell",
+  "bf4a1ea3e4c7f472ee4122f9129f238531681e00b780b18b032b3d75c58fa099": {
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -933,18 +948,13 @@
    "type": "adware",
    "source": "objective-see"
   },
-  "c0c58c799fa1ff6c6de1953d52df1af65772d741e762aad271f55a2595aa8e99": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "c20980d3971923a0795662420063528a43dd533d07565eb4639ee8c0ccb77fdf": {
    "name": "Coldroot",
    "type": "backdoor",
    "source": "objective-see"
   },
   "c3effb8a7449d49a17c5b605045c565398495de5a2a6fd140edfc55c31a915b9": {
-   "name": "darwin_amd64",
+   "name": "SNOWLIGHT",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -962,11 +972,6 @@
    "name": "Puper (DNSChanger, Jahlav, RSPlug-F)",
    "type": "adware",
    "source": "objective-see"
-  },
-  "c73e70e5e6f77509a9c24c95ec4273ce5fa8a4a1610950b4a6e08daaeb6f2ffd": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "c7dd06b20b64b64d3b155b6b77c2778a08ef6a6c0396d7537af411258e57af1e": {
    "name": "SilverSparrow",
@@ -1008,17 +1013,7 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "cf9e84fb07ccd474c111af40d6d3554d056563fd597ac174353fb3589d98e1d5": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "d0a8950f93b4e5045410737191c72b60170b16964091e767cfe478457a5e040b": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "d0fea9953ee649b914ec777e6a9aeb145b8d430dd67bfcbc07efac0ed0c0d1ea": {
    "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
@@ -1048,13 +1043,13 @@
    "type": "",
    "source": "malwarebazaar"
   },
-  "d4b3d46826f82255d286c30b4f094f84a8e3d3f1ce07a9c3acb97e4f1fa0d6a5": {
-   "name": "VShell",
+  "d589ebf8db9901182598ba342b8a1f34756c2a93cde5c28ff17d11320a3184de": {
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "d5e1eea448cb1e108fbbedaf67cc1b54a85eae4f9aab118841e2edaf100533d0": {
-   "name": "darwin_amd64",
+   "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1062,6 +1057,16 @@
    "name": "Conduit (Trovi, VSearch)",
    "type": "adware",
    "source": "objective-see"
+  },
+  "d7351b123902f7fc11a8823e2847707b199f5ae915f24a774cdb3d4a4b9a5ffe": {
+   "name": "VShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "d76e889c709ed929ce5196fef940c08a86f823ab04099b06df6607dc88fa67fe": {
+   "name": "VShell",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "d852ee72d27509a259c203e61f0487ecf791e7ef5ba315ad3ca70d64f1c27aff": {
    "name": "Flasfa (FlsplyDp)",
@@ -1079,7 +1084,7 @@
    "source": "malwarebazaar"
   },
   "da8f5fbc8f9acc7e5b1c827187b091b9b0cc377c4d16e39a4e434ae5c8c6a804": {
-   "name": "darwin_arm64",
+   "name": "SNOWLIGHT",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1088,20 +1093,15 @@
    "type": "",
    "source": "malwarebazaar"
   },
+  "dbccb9ca5db3a08f1cf70c128ca200ec702436bb720a838f0d459af10b665c8a": {
+   "name": "VShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "dd4e67950158511eb7c3ac1a047b551a08da73416d45c2ce3b0e507b40274840": {
    "name": "LoseLose",
    "type": "file destroyer (poc)",
    "source": "objective-see"
-  },
-  "de018a399451cc93debfa47e5e29e0ee48321c72b1122b62052d198e9ec32e88": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "dea010dc04224c85b4c9d65df06615f2cf27890d83d9da2363679b6c6911d004": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "defe0f3c8b0bc220e7bbe3fce6f82e8facb375751c19f37d9bdcbb2b0364a643": {
    "name": "OpinionSpy (Premier Opinion)",
@@ -1113,12 +1113,12 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "e02e585a3a14fb09abd6264270c4e6e18bb44cdcb01389504659de9a09e56206": {
-   "name": "darwin_arm64",
+  "df975065bf246b138c423dc07c183f1cba8abd32f4207862e33c598a36a03618": {
+   "name": "SNOWLIGHT",
    "type": "",
    "source": "malwarebazaar"
   },
-  "e4892fae5ec856a34dc338d4f4ff305c4f55e15e2bdd342c2a7c80b4c7cea330": {
+  "e02e585a3a14fb09abd6264270c4e6e18bb44cdcb01389504659de9a09e56206": {
    "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
@@ -1128,8 +1128,8 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "e6de190937affb550cfe5122dff14e4c6e244f2ed88261c5aacb6504bcc1a7aa": {
-   "name": "AMOS",
+  "e62c5cf0446e2df8fce7e5dd2aa173414eec2c9ffd608313a23d4c913d508d7a": {
+   "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1139,7 +1139,7 @@
    "source": "malwarebazaar"
   },
   "ea881d621943bd0073e8b249fbfc78a90d15b75d00fc80e007a4ed3610eddbb9": {
-   "name": "darwin_arm64",
+   "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1198,6 +1198,11 @@
    "type": "dropper",
    "source": "objective-see"
   },
+  "f581cf2b843ad98ba1b7200bb2518d3d4fafa00f281ff3e36f01f6cec2e97c8e": {
+   "name": "VShell",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "f5d76324cb8fcae7f00b6825e4c110ddfd6b32db452f1eca0f4cff958316869c": {
    "name": "Mughthesec (Safe Finder, Operator Mac)",
    "type": "adware",
@@ -1205,11 +1210,6 @@
   },
   "f668e446d2559657cdbcdf09cd491a0b379a8b17354c87a411b5960841318e76": {
    "name": "SNOWLIGHT",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "f739f58a37dcbfb4adbca3032dea07838023295681796424a537a6221b933486": {
-   "name": "VShell",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1227,11 +1227,6 @@
    "name": "Yort",
    "type": "backdoor",
    "source": "objective-see"
-  },
-  "fad45c358be2255120ba4900e3222127fc3b4a39914e66e1b448332816117e0a": {
-   "name": "VShell",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "fb4cacd332c90657ae415dcf4a67f8ca832017384a5c8a0fd9666954b40f3407": {
    "name": "AMOS",
@@ -1267,6 +1262,11 @@
    "name": "Keydnap",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "fee8c7093df0d91524eb117ad29cdab26e65da2383cb04e4f8b1d53fde11699e": {
+   "name": "VShell",
+   "type": "",
+   "source": "malwarebazaar"
   }
  },
  "labels": [],
