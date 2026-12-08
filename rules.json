@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 202612071943,
- "generated": "2026-12-07T19:43:01Z",
+ "version": 202612081835,
+ "generated": "2026-12-08T18:35:00Z",
  "sources": [
   "objective-see",
   "malwarebazaar",
@@ -18,18 +18,13 @@
    "type": "adware",
    "source": "objective-see"
   },
-  "00e6557116e7ab11f1ea0ab7e668b36b2de4ee524101d074055b8bdda4a965bc": {
-   "name": "AmosStealer",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "013623e5e50449bbdf6943549d8224a122aa6c42bd3300a1bd2b743b01ae6793": {
    "name": "Proton (ParticleSmasher)",
    "type": "backdoor",
    "source": "objective-see"
   },
   "015401fc52e21a7899fea83ef21521c0ea76c74983b496f6d88f5f4f1d68f115": {
-   "name": "odyssey_application_x8664_015401fc52e2.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -44,7 +39,7 @@
    "source": "objective-see"
   },
   "06d83677528256b4b5589cb970c1359233b78cbc62ddb4c38f7d0f4bd5b84f12": {
-   "name": "amos_slice_x8664_06d836775282.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -59,7 +54,7 @@
    "source": "malwarebazaar"
   },
   "0b3123d9b97268709f34c4857d0aef6dd645651a2b38836bf910c3f13e0c8b79": {
-   "name": "odyssey_application_arm64_0b3123d9b972.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -84,7 +79,7 @@
    "source": "malwarebazaar"
   },
   "112c010ea33d26dd0e02cf6ad4ed474ab7b15c29d7a5b452c7e664b0d2567157": {
-   "name": "amos_slice_arm64_112c010ea33d.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -94,7 +89,7 @@
    "source": "objective-see"
   },
   "11cc0bd170765f5b4307ca8c4984c4467fc11fc8dd0ee5d6f1344f8f1c97f0e7": {
-   "name": "amos_slice_x8664_11cc0bd17076.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -119,7 +114,7 @@
    "source": "objective-see"
   },
   "16a410881c07d8810ac2ca9e29cd6f8a23cf2050d5636c0e2722fe1f142da66a": {
-   "name": "amos_slice_x8664_16a410881c07.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -129,7 +124,7 @@
    "source": "objective-see"
   },
   "193a0f4ae53b1d5f717a5dbf5ce30c01c7bca0ba2ba84a4e7751d0e0cec5b8e0": {
-   "name": "odyssey_application_arm64_193a0f4ae53b.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -159,7 +154,7 @@
    "source": "objective-see"
   },
   "1da57b8719067753f589042705492a8f041a7913a5f8aef08a6e7c67d27012b3": {
-   "name": "odyssey_application_x8664_1da57b871906.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -169,7 +164,7 @@
    "source": "objective-see"
   },
   "1e8ed6adec40539b7fc3b46b19595fa4250ca5c630f2c3cf5eca5c16a8967a20": {
-   "name": "amos_slice_x8664_1e8ed6adec40.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -184,22 +179,17 @@
    "source": "malwarebazaar"
   },
   "21e499c0f5a3e862f13545ee0edfcddc240784240ef9130acd992c654eb0ca01": {
-   "name": "amos_slice_arm64_21e499c0f5a3.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "225339e5a3122f633cf60daab348aa33ddb3c903ee784a0b8b9dd15c9af237e2": {
-   "name": "amos_slice_arm64_225339e5a312.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "22e9942876e2edf957420c321ac1cae4f1d204106bece9a8c422d06be281af76": {
    "name": "AmosStealer",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "26bbb2e05971221ddd26ebdd48c577c54364512ec474131e7fd999ef06aeb4fd": {
-   "name": "macsync_launcher_x8664_26bbb2e05971.macho",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -209,7 +199,12 @@
    "source": "objective-see"
   },
   "2760da6646e3b10c850a1facdea32bfc71d09019a6e6b92e193f252ddda6a61b": {
-   "name": "amos_slice_x8664_2760da6646e3.macho",
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "27fcf6a7d45a6ccb40ad30fb6b90cce3e68d8a204929b0c23ced42b0bff87ce7": {
+   "name": "4de0614531e839",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -234,7 +229,17 @@
    "source": "objective-see"
   },
   "2b487e55ba046a3d766db7f0c28e270c3ef9ff598c2e3e8de193135b1c833e15": {
-   "name": "amos_slice_arm64_2b487e55ba04.macho",
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "2ecb408381146eaf5be4b97ac42df08e8b8eed35e5eaab2c957b39312cad499e": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "312627de8e3a0f163695cc0fe5e4bf93a595bf975d1f33a4e3046c2412335747": {
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -258,6 +263,11 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "35013fde433038fe7f9fe8f4965801e961e051c9da9085b6f14e47cdbf2a0410": {
+   "name": "35013fde433038fe7f9fe8f4965801e961e051c9da9085b6f14e47cdbf2a0410.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "35a83f2467d914d113f5430cdbede54ac96a212ed2b893ee9908e6b05c12b6f6": {
    "name": "OSAMiner",
    "type": "cryptominer",
@@ -274,12 +284,12 @@
    "source": "malwarebazaar"
   },
   "37cb382b0f07fbbc0b55eb8a1465065a03eb4a6f0941f10e204bcb6ccdbd177c": {
-   "name": "amos_slice_x8664_37cb382b0f07.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "39098f7880d95c95e9934afce14ced257385a2d4b7d307e906d3e1125b544c54": {
-   "name": "odyssey_application_x8664_39098f7880d9.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -299,7 +309,7 @@
    "source": "objective-see"
   },
   "3c53e2d6c29b4db7f6eeb2b0eef2a418d6350b50513ef8ac005e50aad01a494d": {
-   "name": "amos_slice_x8664_3c53e2d6c29b.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -334,7 +344,7 @@
    "source": "malwarebazaar"
   },
   "3f3fde29afb52716eca81b05f99f10fc8a4abc054d543038ccc3ec35b44c79d5": {
-   "name": "odyssey_application_arm64_3f3fde29afb5.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -349,7 +359,7 @@
    "source": "objective-see"
   },
   "42db4062c2b6e4e24a03dfe61f34069930a3eb38f095e4497e284746329833ee": {
-   "name": "odyssey_application_x8664_42db4062c2b6.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -369,12 +379,12 @@
    "source": "objective-see"
   },
   "47562f7eeb8bea0fbae8b79a3ce4ab3ba57fd9d69554cb24b43016033cdecee7": {
-   "name": "amos_slice_arm64_47562f7eeb8b.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "4772cf4444a5cb61298af9eab0a9ddbcc05fe44d0064be8efd70ee9c75d03772": {
-   "name": "amos_slice_x8664_4772cf4444a5.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -382,11 +392,6 @@
    "name": "GetShell",
    "type": "backdoor",
    "source": "objective-see"
-  },
-  "48a9748310eb2c15f0b7dbe99099a00e1c8fda6d2c1f40c3574f2ff3c71c8baf": {
-   "name": "AmosStealer",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "49c0e7a3270ec6d5a46e4395b5b2689bd19e1739b919ca47cb1e8961f100d806": {
    "name": "AmosStealer",
@@ -399,7 +404,7 @@
    "source": "malwarebazaar"
   },
   "4b6ecb21238029e991d7ee38464cbaac9bd6782363fca68915e14ffa9f822e9d": {
-   "name": "amos_slice_arm64_4b6ecb212380.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -407,16 +412,6 @@
    "name": "IPStorm",
    "type": "botnet",
    "source": "objective-see"
-  },
-  "4d2e0d82fa639c6849f6090b147a3d235bedd581c8e0718e41c08cff3b6ae53a": {
-   "name": "AmosStealer",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "4da50ff78012df29a5f3ed7c446619532c7295e6de57e78825f269ad8adb6af9": {
-   "name": "AmosStealer",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "4e4383494fc34afd6d0ceb9fb6b91cbdfd2a7ac662b6116c129719e04881d9cf": {
    "name": "Lamzev (Malez)",
@@ -449,7 +444,7 @@
    "source": "objective-see"
   },
   "50bb167db9ccb690468e2a52b196a6969358f765559862cf1e610fda9ec682df": {
-   "name": "amos_slice_x8664_50bb167db9cc.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -457,6 +452,11 @@
    "name": "SniperSpy",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "52bdeca6495b29d09f8f4c0171e288bc2fe27a3103aa12cf5d065fe01df7669c": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "52efcfe30f96a85c9c068880c20663db64f0e08346e0f3b59c2e5bbcb41ba73c": {
    "name": "MacDownloader",
@@ -469,12 +469,12 @@
    "source": "objective-see"
   },
   "5419a5b8782a7360bc691b80f1e274a1862afb7bd6d3d608c56f894a003e167b": {
-   "name": "odyssey_application_x8664_5419a5b8782a.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
   "542f858c9b5bbb9385c70e6dda94b7f497decc4d0574fd7cf1f403ea010bc272": {
-   "name": "amos_slice_x8664_542f858c9b5b.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -529,12 +529,12 @@
    "source": "objective-see"
   },
   "5f41accfef0140c2a90d1f4ff2aa5fd88fca29a9aaeb868500a839671b993bc4": {
-   "name": "amos_slice_arm64_5f41accfef01.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "607a3b35723a2a1f89325d4950b375e1823ecd2f5871b2dea42dbabdfff27d08": {
-   "name": "odyssey_application_universal_607a3b35723a.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -553,13 +553,18 @@
    "type": "adware",
    "source": "objective-see"
   },
+  "648ee3c175e2856e538d9bfea4bdc043ff5e348855f6c9444492eeab16d65b09": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "6614978ab256f922d7b6dbd7cc15c6136819f4bcfb5a0fead480561f0df54ca6": {
    "name": "XCSSET",
    "type": "virus",
    "source": "objective-see"
   },
   "661ba98f207e7bc58c946f803538e37a0e97a91a56c64e2d3b7170e3745a5265": {
-   "name": "macsync_applelake_arm64_661ba98f207e.macho",
+   "name": "MacSync",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -573,13 +578,8 @@
    "type": "adware",
    "source": "objective-see"
   },
-  "6746dd10bb48cebf2707e2de52d9c9d775c0c1feb7a2b649f4f1b96b0b7a6b2d": {
-   "name": "AmosStealer",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "67bf5a9cfa57871a8de8e3b5c54821e423d2c85b45240a1d8ff4b6ed35bb3e28": {
-   "name": "odyssey_application_arm64_67bf5a9cfa57.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -589,7 +589,7 @@
    "source": "objective-see"
   },
   "6ba9bffca50950b01210d38bbdb694829969b402013f2ceb8c0efcee2051ff1c": {
-   "name": "odyssey_chatgpt_universal_6ba9bffca509.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -604,7 +604,7 @@
    "source": "malwarebazaar"
   },
   "6d9d89e570b1cd1366e86979ec9ea67d187396bd744ae93fd73fa55d5ac12ec0": {
-   "name": "amos_slice_arm64_6d9d89e570b1.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -634,7 +634,7 @@
    "source": "malwarebazaar"
   },
   "72dd2349dd706cd423e6c0d1bb524581dc5c00c7b767865368a8ea59c7ac1383": {
-   "name": "amos_slice_arm64_72dd2349dd70.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -654,7 +654,7 @@
    "source": "objective-see"
   },
   "7a58e2a65258a1eec76a01d9b31b2c90af6704d82d63ed3bbd992abb68297fb2": {
-   "name": "macsync_gapi_update_x8664_7a58e2a65258.macho",
+   "name": "MacSync",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -664,7 +664,7 @@
    "source": "objective-see"
   },
   "7aff3d464a8233b5929b1560d98fc04ba6aa345f7b026490ad9cd7892c1c5cd1": {
-   "name": "amos_slice_x8664_7aff3d464a82.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -682,6 +682,11 @@
    "name": "CoinThief",
    "type": "bitcoin stealer",
    "source": "objective-see"
+  },
+  "7f9a34b4f063ad8f874cca54a4ca20c882fbf0281037f10640fc889537829442": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "8029e7b12742d67fe13fcd53953e6b03ca4fa09b1d5755f8f8289eac08366efc": {
    "name": "TinyShell",
@@ -789,7 +794,7 @@
    "source": "objective-see"
   },
   "932f889dfe55373a8ff2d52fbb0ea0038f3e717e061b0ba74c88d016441367b7": {
-   "name": "amos_slice_arm64_932f889dfe55.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -828,13 +833,18 @@
    "type": "",
    "source": "malwarebazaar"
   },
+  "9e67026e84ad210d6a5e4d759c02aa99cb9b0dd891fd83103146e42f7dc8b242": {
+   "name": "0537276d382",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "a29f3acaba38b98444cbbb0ef678764e8cabacff497267e1f7ed13dcfd923295": {
    "name": "AmosStealer",
    "type": "",
    "source": "malwarebazaar"
   },
   "a46f3501a74942677a0c9b9414fe3f2ca0470b2078b5fda34c8a2dabcfc11aab": {
-   "name": "amos_slice_x8664_a46f3501a749.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -844,12 +854,7 @@
    "source": "objective-see"
   },
   "a5575cb7318bc50ec9116d95bb48037683c6657bcde2287b7c74ecfb27d40649": {
-   "name": "macsync_gapi_update_arm64_a5575cb7318b.macho",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "a6973ad774f956d51d6cd782eb16deeba5bb85a37c90787a747248fcca55678c": {
-   "name": "AmosStealer",
+   "name": "MacSync",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -934,7 +939,7 @@
    "source": "objective-see"
   },
   "b46da334d97aaf210873c89bdb08da18db88cc84638986af513a49d663e4091d": {
-   "name": "macsync_applelake_x8664_b46da334d97a.macho",
+   "name": "MacSync",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -948,13 +953,18 @@
    "type": "adware",
    "source": "objective-see"
   },
+  "b67ab5ad6c77dc6dfe59177526c42673419e9515d03623a90a38b6679a6c503a": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "b8fe2867ec4c8a95dc84d94c18d718249e1bc01bd6a029b1fdd251b381f19e02": {
-   "name": "odyssey_application_universal_b8fe2867ec4c.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
   "ba4fa5371f8daef52c72e6c1030c5c97c0479f7092d5d70b84afc4598c252505": {
-   "name": "amos_slice_x8664_ba4fa5371f8d.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -963,8 +973,8 @@
    "type": "worm",
    "source": "objective-see"
   },
-  "bb93605d48eb53cdd05c9c374939bb9733662bf2198c6c85b4e9659aa34e2523": {
-   "name": "macsync_launcher_universal_bb93605d48eb.macho",
+  "bcc18132f4e65a5d542a92c3952bfca602644bb55526f0667b60f714ce297c37": {
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -979,7 +989,7 @@
    "source": "objective-see"
   },
   "c0aaf0e1c1aab4b539fa658ccbd508605c008024211cc41ae4e7702f53e07d42": {
-   "name": "odyssey_application_universal_c0aaf0e1c1aa.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1024,12 +1034,7 @@
    "source": "objective-see"
   },
   "c923ecf98992b79ca7129199b050242be73184f5f8b0159eaf6fab9ef854a53f": {
-   "name": "odyssey_application_universal_c923ecf98992.macho",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "c9a1617e4c75002c1709991c2df9e005054352f325099c9be4e027f59be62075": {
-   "name": "macsync_launcher_arm64_c9a1617e4c75.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1038,18 +1043,13 @@
    "type": "ransomware",
    "source": "objective-see"
   },
-  "ca89e660448a865b0049afb9ff2868cbab4bdc157f084c0494eac6160de52b92": {
-   "name": "AmosStealer",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "cd36e81a9e0d087894e7224db2ae2e1b862a52ebe5b12e33e414890aa21d5b99": {
    "name": "AmosStealer",
    "type": "",
    "source": "malwarebazaar"
   },
   "ce19c30dc1b3ee54473544090397b2239a85a9bdc4c75f76bdd8347a0c96f140": {
-   "name": "amos_slice_arm64_ce19c30dc1b3.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1094,7 +1094,7 @@
    "source": "objective-see"
   },
   "d29ae5317de4d11481e1fde1961dd85b56c364cb8467f9771ec97bfdb792e486": {
-   "name": "macsync_gapi_update_universal_d29ae5317de4.macho",
+   "name": "MacSync",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1104,7 +1104,7 @@
    "source": "malwarebazaar"
   },
   "d571b5cb69ad8a96023ae5baaf46345bde6737abfb30a7cd23811075c400988b": {
-   "name": "odyssey_application_universal_d571b5cb69ad.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1119,12 +1119,12 @@
    "source": "objective-see"
   },
   "dac02091690c8a3388369804163dde2bb4bdad7f31c7b99effea82c526dac8a1": {
-   "name": "odyssey_chatgpt_arm64_dac02091690c.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
   "dce18d11c14448c4c630d989f833894a7d4fa5c4750f49f82a797dc373e281d3": {
-   "name": "amos_slice_arm64_dce18d11c144.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1154,7 +1154,7 @@
    "source": "malwarebazaar"
   },
   "e346b2dff0e8fb57a42a328dbbd2417680018d165d7b744b746a2da47c177f5a": {
-   "name": "odyssey_application_universal_e346b2dff0e8.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1163,13 +1163,13 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "e59421d9a304e6f13f41796e004c33da95d6ab4f4f0fabb06f87f5b93a97785d": {
-   "name": "AmosStealer",
+  "e6bc183c40df4609c806b6de161b2f0edb77ad0c1d03c7cb505cd2508edc9912": {
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
-  "e6bc183c40df4609c806b6de161b2f0edb77ad0c1d03c7cb505cd2508edc9912": {
-   "name": "amos_slice_arm64_e6bc183c40df.macho",
+  "ea2163fef063057eb6109a31e0524350cc67c29eab89d7286e7477775eae9d01": {
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1189,7 +1189,7 @@
    "source": "objective-see"
   },
   "edbf9f9b5c8f71e7907d9f18a9e50d654da5ee1cf8632d96af6e642b44e05625": {
-   "name": "macsync_applelake_universal_edbf9f9b5c8f.macho",
+   "name": "MacSync",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1244,7 +1244,7 @@
    "source": "objective-see"
   },
   "fc45d6a18995e94353fda375e8f2740a3a572dfa938054a7f78d1892edf3ee18": {
-   "name": "odyssey_chatgpt_x8664_fc45d6a18995.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1259,7 +1259,7 @@
    "source": "objective-see"
   },
   "fe545bcfc887935e1066283e04760eb23000a03434f3c40398d9e60463ec184d": {
-   "name": "odyssey_application_x8664_fe545bcfc887.macho",
+   "name": "OdysseyStealer",
    "type": "",
    "source": "malwarebazaar"
   },
