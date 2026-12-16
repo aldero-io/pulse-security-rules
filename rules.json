@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 202612150154,
- "generated": "2026-12-15T01:54:36Z",
+ "version": 202612160223,
+ "generated": "2026-12-16T02:23:27Z",
  "sources": [
   "objective-see",
   "malwarebazaar",
@@ -133,11 +133,6 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "1ae29ec0ec5be90d377e48f1f9df3cc0c7ca2a9c6d0e6d78c782033bc1f9ed7c": {
-   "name": "macho_1ae29ec0ec5b.bin",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "1cbbcdb0bae60978018728d619cbdb787d8aaf3bb2ea70a57fe2a938e6155143": {
    "name": "macho_1cbbcdb0bae6.bin",
    "type": "",
@@ -237,11 +232,6 @@
    "name": "OSAMiner",
    "type": "cryptominer",
    "source": "objective-see"
-  },
-  "38fc84f66d402a2680779135145a4cb035a74aa36888d4b66285759dc2600d83": {
-   "name": "macho_38fc84f66d40.bin",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "3a9e72b3810b320fa6826a1273732fee7a8e2b2e5c0fd95b8c36bbab970e830a": {
    "name": "rShell",
@@ -598,11 +588,6 @@
    "type": "",
    "source": "malwarebazaar"
   },
-  "83226fbe17317fd249524111babe2919690185fe1042103ce14d548378457464": {
-   "name": "macho_83226fbe1731.bin",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "83e4e13561e93ecbab350b0b8b2f3634f95185fb31876c1282521ba5747af92f": {
    "name": "Inqtana (Niqtana)",
    "type": "worm (poc)",
@@ -617,6 +602,11 @@
    "name": "Shlayer",
    "type": "adware",
    "source": "objective-see"
+  },
+  "857c807b3100857e198a8864ea907d6c4b14033baf924847a9ab905bf8676c10": {
+   "name": "macho_857c807b3100.bin",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "85cef10439f5726c3594311b9f9aed9b38061dd2c2a33cbacb940a10dcf2df07": {
    "name": "macho_85cef10439f5.bin",
@@ -685,6 +675,11 @@
   },
   "8e997e98b2731804ab542d0a08769250013369609f40ead6019808a730ea54d3": {
    "name": "macho_8e997e98b273.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "8ef01195f33e73e83bb29a64a9a019930b34f73fa67ed474d7155604455c3c6b": {
+   "name": "macho_8ef01195f33e.bin",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -837,11 +832,6 @@
    "name": "RealTimeSpy",
    "type": "backdoor",
    "source": "objective-see"
-  },
-  "af435f5eea19ebabfb1b0d8bab10ce9d04b694c1c589cb64526b3365fd18288c": {
-   "name": "macho_af435f5eea19.bin",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "af7c395426649c57e44eac0bb6c6a109ac649763065ff5b2b23db71839bac655": {
    "name": "GreenLambert",
@@ -1053,10 +1043,20 @@
    "type": "",
    "source": "malwarebazaar"
   },
+  "d4cd562ff46339a3b6294e2f823c359f27b10b5bb9f559ccd7514cf3f99ceb9e": {
+   "name": "macho_d4cd562ff463.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "d64d7b2825b2065ae0f992858e0ecb3459ecfd4d86541d8fc888522e03d14acf": {
    "name": "Conduit (Trovi, VSearch)",
    "type": "adware",
    "source": "objective-see"
+  },
+  "d6e351b239a10da051bc714f217f0c7e7d40638e7359ab6a85196bdcbf9c5aca": {
+   "name": "macho_d6e351b239a1.bin",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "d852ee72d27509a259c203e61f0487ecf791e7ef5ba315ad3ca70d64f1c27aff": {
    "name": "Flasfa (FlsplyDp)",
@@ -1075,11 +1075,6 @@
   },
   "db01a67e29e6899fc76c2bfcf4b78d2c4a026d858f9ec0b5d23c1fae2cbd99fc": {
    "name": "macho_db01a67e29e6.bin",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "db1358ace72a546e783afff2c7e8a55f13b732a346e8ac8e87bbd1c5baf16f2b": {
-   "name": "macho_db1358ace72a.bin",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1102,6 +1097,11 @@
    "name": "Leverage (FlashyComposer)",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "df97067393cbf250994a5e3fd1455db8c194170517558ae11820dd551cd25961": {
+   "name": "macho_df97067393cb.bin",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "dff4527f92c985d3b9ac7dd9d9c3b610dfbe7fc8a0ffda6ef5c1f92948d47087": {
    "name": "dff4527f92c985d3.macho",
@@ -1203,6 +1203,11 @@
    "type": "dropper",
    "source": "objective-see"
   },
+  "f52b463d746a77f00630bb5c463f7838b25bb89b7f63f729a264f894fa41b3a5": {
+   "name": "macho_f52b463d746a.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "f5d76324cb8fcae7f00b6825e4c110ddfd6b32db452f1eca0f4cff958316869c": {
    "name": "Mughthesec (Safe Finder, Operator Mac)",
    "type": "adware",
@@ -1240,11 +1245,6 @@
   },
   "fa1d4f1c12bcc4b2a1196dd989c399d6378931f45b2f714e334b55ff82cd8c52": {
    "name": "fa1d4f1c12bcc4b2.macho",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "fbe79abee67ea1571716d7f3946d9f6c421cab30ef06e8f5995dd53e7e0b8907": {
-   "name": "macho_fbe79abee67e.bin",
    "type": "",
    "source": "malwarebazaar"
   },
