@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 202612160223,
- "generated": "2026-12-16T02:23:27Z",
+ "version": 202612161718,
+ "generated": "2026-12-16T17:18:10Z",
  "sources": [
   "objective-see",
   "malwarebazaar",
@@ -14,7 +14,7 @@
    "source": "objective-see"
   },
   "008a467c8b3edc8df61511ecbaba354e0fe2013f5203f70a43344974501d43e2": {
-   "name": "008a467c8b3edc8d.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -44,7 +44,7 @@
    "source": "objective-see"
   },
   "0b8276849b3b3ca20d2c039283fddb3db9f3faf25438457a7d2a05357882d3c0": {
-   "name": "macho_0b8276849b3b.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -64,12 +64,12 @@
    "source": "objective-see"
   },
   "1049d733d18cc536b25a823879493ae1a2343242a822403f033c79f3d8cd18b8": {
-   "name": "macho_1049d733d18c.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "10dcee8ca266c21e6504d025c7e65aa2319badd39f9884de29d75d2b04ea68f1": {
-   "name": "10dcee8ca266c21e.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -79,7 +79,7 @@
    "source": "objective-see"
   },
   "11c0b946e0fb992bf27bc7a8c798d1d7097b791c8f444c4dc356536960225d04": {
-   "name": "macho_11c0b946e0fb.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -99,7 +99,7 @@
    "source": "objective-see"
   },
   "14a382e1fb6d7e656372929a91aabeb9c95658e8fb6da3a9b02649b3f0cbba5f": {
-   "name": "macho_14a382e1fb6d.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -109,7 +109,7 @@
    "source": "objective-see"
   },
   "17a42e987655f74bb6b5113388ade5974d28786759b80875b2c28615f018be1d": {
-   "name": "17a42e987655f74b.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -119,7 +119,7 @@
    "source": "objective-see"
   },
   "1956d7364095af562130a9e8d9834088cd2ad468f8975b025f37a0dbe14a7cb8": {
-   "name": "macho_1956d7364095.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -134,7 +134,7 @@
    "source": "objective-see"
   },
   "1cbbcdb0bae60978018728d619cbdb787d8aaf3bb2ea70a57fe2a938e6155143": {
-   "name": "macho_1cbbcdb0bae6.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -159,22 +159,22 @@
    "source": "objective-see"
   },
   "20ab655e1bc855a4e8166060238c2845f03b09a0650da68673fe3284760254ee": {
-   "name": "20ab655e1bc855a4.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "20c3715eca0384ac70ae83c1f86fa41ec5cf78deb934a0c41775b0a4f72cebf2": {
-   "name": "macho_20c3715eca03.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "2272234b1314976ea467d381413ba70a5ec835574ee8fbbdc97839062ca0a3ee": {
-   "name": "2272234b1314976e.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "25bc5302726923f5ca0bba3b024cf7740ee95b409bc2a3cc6b64092ff1f16507": {
-   "name": "macho_25bc53027269.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -224,7 +224,7 @@
    "source": "objective-see"
   },
   "358c2e9c37ef15bfc53605e93bbfb75a97131e642467239f15d2b57937165fe5": {
-   "name": "358c2e9c37ef15bf.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -269,7 +269,7 @@
    "source": "objective-see"
   },
   "41b263d3dc8d221e9b44d95e53a96e79f0a7667f2087dcf735bc3a444cea8983": {
-   "name": "41b263d3dc8d221e.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -279,7 +279,7 @@
    "source": "objective-see"
   },
   "436c7d79815d3e94cd9612c4b31b3411bc3338929cb969d2583ac0f25adbe6c0": {
-   "name": "macho_436c7d79815d.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -374,7 +374,7 @@
    "source": "objective-see"
   },
   "5620e5804d63ecf9855530f5fe3f8f0f616b479e61aba727512535e4cce50ec0": {
-   "name": "macho_5620e5804d63.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -389,7 +389,7 @@
    "source": "objective-see"
   },
   "5af93990d9fc1299872d88b2c99f2042f4c032faf99650f251aafc6daf9beb42": {
-   "name": "5af93990d9fc1299.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -419,7 +419,7 @@
    "source": "objective-see"
   },
   "5ed2e506a7db65822dfdb96962bdacb0d7c13c04a2979dcb771387efcd264602": {
-   "name": "macho_5ed2e506a7db.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -434,12 +434,12 @@
    "source": "objective-see"
   },
   "61dc548ad844bec5bd46848a489bd14b300e9892799218558bedb3aaa02c4500": {
-   "name": "macho_61dc548ad844.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "65435c2ad562f71e1f1fc3a31e3e0e401c4fcb006bf44166bea06171255931f9": {
-   "name": "65435c2ad562f71e.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -489,7 +489,7 @@
    "source": "objective-see"
   },
   "72b7ec392a290dbf32c2f97ab75de2f80b432296eba183130de5544abe89ac34": {
-   "name": "macho_72b7ec392a29.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -514,17 +514,17 @@
    "source": "malwarebazaar"
   },
   "774ef00c4292f774efc62b61985f7fcd1241f8a931242ada93d8af010f524c5c": {
-   "name": "macho_774ef00c4292.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "77d3244c311c25f745ce21f66f65683f5e932e34f00219bf10b7a2118a9e41e1": {
-   "name": "macho_77d3244c311c.bin",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "7820d47787444f2bbb0949c63b2523b14fe21a39dcd9927765762a6d4b6da950": {
-   "name": "7820d47787444f2b.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -539,7 +539,7 @@
    "source": "objective-see"
   },
   "7ba1ec1a16c5e49feaa12d0dfe27f95f7bcc95fa2bd6cb09e4fe60fc42775a82": {
-   "name": "macho_7ba1ec1a16c5.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -559,7 +559,7 @@
    "source": "malwarebazaar"
   },
   "7e3c6f9d51d6ca8f348fc257a08db71a1aebdcda15dd9cfea604cc9f5c01c32d": {
-   "name": "macho_7e3c6f9d51d6.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -604,12 +604,12 @@
    "source": "objective-see"
   },
   "857c807b3100857e198a8864ea907d6c4b14033baf924847a9ab905bf8676c10": {
-   "name": "macho_857c807b3100.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "85cef10439f5726c3594311b9f9aed9b38061dd2c2a33cbacb940a10dcf2df07": {
-   "name": "macho_85cef10439f5.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -619,12 +619,12 @@
    "source": "objective-see"
   },
   "87d74bc74c1cb791903d3c68e41eae8b708253a4957a289eb5572278f9842fad": {
-   "name": "macho_87d74bc74c1c.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "883a36d6e230e42f93b4ff419379e27a637fbd4e44d336991cbf8fb1d7a3cbc0": {
-   "name": "macho_883a36d6e230.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -649,7 +649,7 @@
    "source": "objective-see"
   },
   "8a908d6119018785f806ce0d2ef8067700370a53a282b2e6f9fff4beea37ffd5": {
-   "name": "macho_8a908d611901.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -659,7 +659,7 @@
    "source": "objective-see"
   },
   "8cdf2b2caa9d697687963dc72b0cdf5e6ac76dc6f85813f514af7b357fa05831": {
-   "name": "macho_8cdf2b2caa9d.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -674,12 +674,12 @@
    "source": "objective-see"
   },
   "8e997e98b2731804ab542d0a08769250013369609f40ead6019808a730ea54d3": {
-   "name": "macho_8e997e98b273.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "8ef01195f33e73e83bb29a64a9a019930b34f73fa67ed474d7155604455c3c6b": {
-   "name": "macho_8ef01195f33e.bin",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -699,7 +699,7 @@
    "source": "objective-see"
   },
   "904fdaa497e3ea8e5d242acc9d2e8bb89b41086783bca88775860a6b15473a78": {
-   "name": "macho_904fdaa497e3.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -709,7 +709,7 @@
    "source": "objective-see"
   },
   "92332ac9e082419b3d89cdbcf5bd82a9a30afc40dfd24f0f2ad80ab833a84447": {
-   "name": "macho_92332ac9e082.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -719,7 +719,7 @@
    "source": "objective-see"
   },
   "950702976feff5c7d85cfd351cbb3c707c3800fe4f2a0a9d4089bbd3d47516e0": {
-   "name": "macho_950702976fef.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -734,7 +734,7 @@
    "source": "malwarebazaar"
   },
   "96380895e9f727abbcceb6d2c77507a5d1f37ee2d0377c8f9b22cf277e64698c": {
-   "name": "96380895e9f727ab.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -749,17 +749,17 @@
    "source": "objective-see"
   },
   "9937090269f51c5ed3045f92e0b21b995c4448a363433aa07fbbbb650465b040": {
-   "name": "macho_9937090269f5.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "993af2ab224eb3eeadb4b47b8e855d86dc8aa3a9bdc3e65cba7e5c2f843d7e12": {
-   "name": "993af2ab224eb3ee.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "9a4fee6d9c0a0d33d3b7664c589073746d513e26d202ad5eeac1885eebbc4331": {
-   "name": "9a4fee6d9c0a0d33.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -769,17 +769,17 @@
    "source": "objective-see"
   },
   "9d97860df9b9994dbfc91e84be97cc4f9cefd36af5a506398b6bf97e25551ef1": {
-   "name": "macho_9d97860df9b9.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "9f8c298bac338546fd3c45c9773605593908f52255930b507af6b8f7f42fe473": {
-   "name": "macho_9f8c298bac33.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "a30f208593030452e85239b347100e6f86e70c3b80e8862e0c492d8e45ce90ab": {
-   "name": "a30f208593030452.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -799,7 +799,7 @@
    "source": "objective-see"
   },
   "a86f369c3e9a4421e9a1d188791eaba6dfbf36c08145f994612401deebf2b136": {
-   "name": "a86f369c3e9a4421.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -819,7 +819,7 @@
    "source": "objective-see"
   },
   "ac63d41b0f3edcbbf3483ea11198dc7f5345eeb359e2e182597e3b423fdc4273": {
-   "name": "ac63d41b0f3edcbb.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -839,7 +839,7 @@
    "source": "objective-see"
   },
   "afda42e0e5b913b2d5cefdc5fe0f45824ef7e4ffd052b9d48ca31ea0b61e9888": {
-   "name": "macho_afda42e0e5b9.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -889,7 +889,7 @@
    "source": "objective-see"
   },
   "b5b36131ad55d78457880dd1a1a64a848c8bfe0461f83cdbc7eb98ab47903726": {
-   "name": "macho_b5b36131ad55.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -899,17 +899,17 @@
    "source": "objective-see"
   },
   "b861c3b146abe19db0bd229c5afc07e2e4c69c916cf35929c6b58fe8430f2ba7": {
-   "name": "b861c3b146abe19d.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "b8f17b93c469ebf1abce1859a5b00c29bab8ea5747c8136af8bda85d0ac13ee9": {
-   "name": "macho_b8f17b93c469.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "b91a19e395d88806a54f6b5b6496bf7027f112cdf8d9bf97c6af37e37649611a": {
-   "name": "macho_b91a19e395d8.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -924,7 +924,7 @@
    "source": "malwarebazaar"
   },
   "c0839cca49f828a9688eb2ac655f9e5b2a86a8f1d40d4c51ab6c659b067c10f8": {
-   "name": "macho_c0839cca49f8.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -934,7 +934,7 @@
    "source": "objective-see"
   },
   "c20860e135b453903e8b5b993818eceb9a4b05e75a981314c140e5395436e469": {
-   "name": "c20860e135b45390.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -954,7 +954,7 @@
    "source": "objective-see"
   },
   "c6376183a0e5417ca21a998622b81953545379ab0c10c997b0941a280d7600ca": {
-   "name": "c6376183a0e5417c.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -984,7 +984,7 @@
    "source": "objective-see"
   },
   "ca4b94ae6fcf3e05682b953c6d0e9c6c3faa978c6e7d10b88a069dc317be2e7e": {
-   "name": "macho_ca4b94ae6fcf.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1034,7 +1034,7 @@
    "source": "objective-see"
   },
   "d2611063380f3b8e0b25a0fc809fb43510f43827e3b77903a720d80b71d7ba57": {
-   "name": "d2611063380f3b8e.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1044,7 +1044,7 @@
    "source": "malwarebazaar"
   },
   "d4cd562ff46339a3b6294e2f823c359f27b10b5bb9f559ccd7514cf3f99ceb9e": {
-   "name": "macho_d4cd562ff463.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1054,7 +1054,7 @@
    "source": "objective-see"
   },
   "d6e351b239a10da051bc714f217f0c7e7d40638e7359ab6a85196bdcbf9c5aca": {
-   "name": "macho_d6e351b239a1.bin",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1069,12 +1069,12 @@
    "source": "malwarebazaar"
   },
   "da650c4964fdf96af9d121ec9532d8bcd737e04246ef2bdcffc37e94f8fd2873": {
-   "name": "da650c4964fdf96a.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "db01a67e29e6899fc76c2bfcf4b78d2c4a026d858f9ec0b5d23c1fae2cbd99fc": {
-   "name": "macho_db01a67e29e6.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1084,7 +1084,7 @@
    "source": "objective-see"
   },
   "ddafc711d6c296b895cd92341a7fdfd0b1ce1683e44f0b4c1189d988940dcad0": {
-   "name": "macho_ddafc711d6c2.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1099,22 +1099,22 @@
    "source": "objective-see"
   },
   "df97067393cbf250994a5e3fd1455db8c194170517558ae11820dd551cd25961": {
-   "name": "macho_df97067393cb.bin",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "dff4527f92c985d3b9ac7dd9d9c3b610dfbe7fc8a0ffda6ef5c1f92948d47087": {
-   "name": "dff4527f92c985d3.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "e36261d6592e8ac615b451734918ea16494e40b80f058319ae40b13c332725f0": {
-   "name": "e36261d6592e8ac6.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
   "e3cd2f91daf8d623bc8b2c9ac21fcd92ae1fddba8453592bb83f2867f3715592": {
-   "name": "e3cd2f91daf8d623.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1159,7 +1159,7 @@
    "source": "malwarebazaar"
   },
   "f0c3d0d897e0fedc53372c471deda156eb6a3697bb8f328d9e16b0f29cde8849": {
-   "name": "f0c3d0d897e0fedc.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1179,7 +1179,7 @@
    "source": "objective-see"
   },
   "f3d075e380efcc29b532a212283d3d30263ff9ab5f089d9198473448d7ffe32c": {
-   "name": "macho_f3d075e380ef.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1189,7 +1189,7 @@
    "source": "malwarebazaar"
   },
   "f4a5bc9011f9153c3d6905d5457d7fee659687f90fbf347865bf7e5b256c6f4a": {
-   "name": "macho_f4a5bc9011f9.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1204,7 +1204,7 @@
    "source": "objective-see"
   },
   "f52b463d746a77f00630bb5c463f7838b25bb89b7f63f729a264f894fa41b3a5": {
-   "name": "macho_f52b463d746a.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1219,7 +1219,7 @@
    "source": "malwarebazaar"
   },
   "f6bc54ec73f3ff74dda836109eb852fe879eec2c15ebadf777739ccca746b4ea": {
-   "name": "macho_f6bc54ec73f3.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1229,7 +1229,7 @@
    "source": "objective-see"
   },
   "f9ae3ee8c0f4f84907099168b1252f41f0094ce676a19144b0c4a51f074c74fb": {
-   "name": "f9ae3ee8c0f4f849.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1239,12 +1239,12 @@
    "source": "objective-see"
   },
   "fa1ca7c876bf4e1b496c7e4b2c4a777a8a42016fdc04c24390620b723c395b89": {
-   "name": "macho_fa1ca7c876bf.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "fa1d4f1c12bcc4b2a1196dd989c399d6378931f45b2f714e334b55ff82cd8c52": {
-   "name": "fa1d4f1c12bcc4b2.macho",
+   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1264,7 +1264,7 @@
    "source": "objective-see"
   },
   "feb607455cb725dcb73368637767c5795132acf57e01b07a5c45e49a0fd2d822": {
-   "name": "macho_feb607455cb7.bin",
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   }
