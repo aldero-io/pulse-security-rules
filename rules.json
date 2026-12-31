@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 202612301425,
- "generated": "2026-12-30T14:25:06Z",
+ "version": 202612311437,
+ "generated": "2026-12-31T14:37:19Z",
  "sources": [
   "objective-see",
   "malwarebazaar",
@@ -38,6 +38,11 @@
    "type": "virus (poc)",
    "source": "objective-see"
   },
+  "041978767dd38251fe09b9a9d3d541e89472b0d4df66d718355d798a514d8125": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "06bf4694bb53c4fc09f1304b28798d28eb06ef0bcc79cbec6098b7dd69288506": {
    "name": "AoboKeylogger (Baoba)",
    "type": "keylogger",
@@ -55,6 +60,11 @@
   },
   "08e7189c1af62422647b322b275ca6c53ca4e9b6cbbff176106b8bbc61c0fd40": {
    "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "0c6cef2bf72ef142a442c797e3dbce1821626888702ba3e3332ae3885ec64af0": {
+   "name": "0c6cef2bf72ef142.bin",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -83,11 +93,6 @@
    "type": "adware",
    "source": "objective-see"
   },
-  "12643485afc167b55dd3d824a3eb04db2cd99061c8145c2edb6e1d75bebe7e68": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "12af7ae4815e095fd1f6852df07eccaec870c062ffcdf4c0edbe17312da2c37c": {
    "name": "ClickAgent",
    "type": "adware",
@@ -114,6 +119,16 @@
    "source": "malwarebazaar"
   },
   "16bd22266f772e1fd6d93193649965334bb70be857602f11929dee90b43c9ead": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "1795b9d93f09a71b2ad7cf424e32181cfc9da24cf11f35a78753892bac05c30e": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "17c590eea591f50fea24f1afb1a5e41dd216f51d9b2625a2367101fff05f0ae8": {
    "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
@@ -173,12 +188,22 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "20afb5f1b4462f55a01639aa011521e0549bb79b12854cd11d3db9e7947e09ca": {
+  "20a513bc12983b6e8fd0f66235aa02201b8a2d05f4d06d97425e5c29de01ad7d": {
    "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "2131a50f8dd0ee2a08c6fce686e446d266d776da4d99410bf4665532fe304da5": {
+   "name": "SNOWLIGHT",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "262f57d64b75b2833dfb723b9790e172eb103b627c98dd7427567c616f04d38c": {
+   "name": "SNOWLIGHT",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "266af2ee6a99d7f36f8a9f4a3ab2693fe12be02bc4858d5507f22b3fbbfe7e61": {
    "name": "SNOWLIGHT",
    "type": "",
    "source": "malwarebazaar"
@@ -213,6 +238,11 @@
    "type": "",
    "source": "malwarebazaar"
   },
+  "2ebe04ae566c4932a9d5718c3ee59d92164384c86d285b732527d8b3cfb5daab": {
+   "name": "AMOS",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "301857c660ba4bff12274dacc1fe02153eb40355bc23764d99cc4845c499eacc": {
    "name": "nb_daemon",
    "type": "",
@@ -222,11 +252,6 @@
    "name": "ElectrumStealer",
    "type": "cryto stealer",
    "source": "objective-see"
-  },
-  "337f42aedab7d690ad5fac567c8f29b4760d8305c55afef07a26b906e26a12dd": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "33a244a00dd9095be641299c1710f903a440e26f197344afc5c189ae4a76ea29": {
    "name": "Tsunami (Kaiten)",
@@ -242,6 +267,11 @@
    "name": "OSAMiner",
    "type": "cryptominer",
    "source": "objective-see"
+  },
+  "35cd4215429ed505f02bb4252fbae55110bf59f2de0729b11624d4ced5aafc80": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "3676e6c3c570369d949f0bc7a79fce054c794bd96293a4fb1b0cc744d5e8a492": {
    "name": "SNOWLIGHT",
@@ -263,20 +293,10 @@
    "type": "",
    "source": "malwarebazaar"
   },
-  "39c32a9d413eae0b5a68347cffe52cde52778d8a85fd410f64f7b249429f578f": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "3a9e72b3810b320fa6826a1273732fee7a8e2b2e5c0fd95b8c36bbab970e830a": {
    "name": "rShell",
    "type": "backdoor",
    "source": "objective-see"
-  },
-  "3af37228f730044f51f1af3be32bb091820e5fc0f8ceeca8d66f8156fe1e846c": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "3bb96bfaf492782b38985f4bd6b7e7f9dc22c1332b42bb74b16041298fd31f93": {
    "name": "WatchCat",
@@ -299,6 +319,11 @@
    "source": "objective-see"
   },
   "3f2dbb31900036119bae5118dcdd3eea9e70842992bde30a3d8e5fed7b22afa0": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "3f3afdbcee13d88ccab8740380f163f4fd75a003afa5e5b59a6497fe427cf180": {
    "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
@@ -393,11 +418,6 @@
    "type": "adware",
    "source": "objective-see"
   },
-  "4ecd1c1d0bfac16b253733ce1bd8a9966ef54be24beda149a1a27bda7fb43150": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "4f3003dd2ed8dcb68133f95c14e28b168bd0f52e5ae9842f528d3f7866495cea": {
    "name": "FinSpy",
    "type": "backdoor",
@@ -438,15 +458,15 @@
    "type": "worm",
    "source": "objective-see"
   },
+  "54c003b869b44197de80950103abc758fed36dba614037bac93aeb101c1005e8": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "5586be30d505216bdc912605481f9c8c7bfd52748f66c5e212160f6b31fd8571": {
    "name": "MaMi",
    "type": "adware",
    "source": "objective-see"
-  },
-  "56b3c5c0cb278700babe92a17c9b10b3c8340f4529f8471a502933279389280c": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "584166fab1760af53fc1e41227555e7d90634dbc1c803c427beba2e27e0a406d": {
    "name": "Cosmac (iAdware, Macrocosm)",
@@ -457,11 +477,6 @@
    "name": "Ventir",
    "type": "backdoor",
    "source": "objective-see"
-  },
-  "5b692a03bbe66c371d42c4d9435f8adba213cde6ae02ccda80df46be178b2abe": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "5b7792a16c6b7978fca389882c6aeeb2c792352076bf6a064e7b8b90eace8060": {
    "name": "Snake",
@@ -477,11 +492,6 @@
    "name": "WeaponX",
    "type": "rootkit (poc)",
    "source": "objective-see"
-  },
-  "5d49f1c19bdb0e6b67f47b7968e23685b3f2d273bb45ba5ec6251ce6fc3b3ff3": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "5d4f4fb2a663f1f79fb96edcd832374304af877938747b5844daacf4beba2427": {
    "name": "WireLurker (Machook)",
@@ -508,11 +518,6 @@
    "type": "",
    "source": "malwarebazaar"
   },
-  "613c0d3324d3d6b324655c29d887e85580e061eb39d5974e0e3aaf9f888be8ac": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "617f7301fd67e8b5d8ad42d4e94e02cb313fe5ad51770ef93323c6115e52fe98": {
    "name": "MacRansom",
    "type": "ransomware",
@@ -528,23 +533,13 @@
    "type": "adware",
    "source": "objective-see"
   },
-  "6240cdcb1c38322c71f56de1f4a5085e9b71192e9442ba1a352fc47302fb03a8": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "631c875a598d87adf2e611686e7e14cb8fa14e28956415c90f165f193904e8ef": {
+  "62a4aa9f434508ff4ff09976fdcb40b761504feb0fd9d225baf763a153b5eb48": {
    "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "636706c336c3961e2332b718eb4523ea09f60462fbe482424f4cb1df27c85d8c": {
    "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "64f920ce89a499ae42bf23b605568036cc8b1ea66f3f4b5d73b1e0b824aad813": {
-   "name": "AMOS",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -562,6 +557,11 @@
    "name": "Genieo (InstallMac)",
    "type": "adware",
    "source": "objective-see"
+  },
+  "6769674ca54011647956a23cbb6fe73ec59e4fe961390ca9737bc99183127389": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "676efa110a0159c3b0c9532f94199a19888fed00d2b8430287b1795b5591dd37": {
    "name": "Foxveil",
@@ -598,6 +598,11 @@
    "type": "adware/pup",
    "source": "objective-see"
   },
+  "71b0d6dde93cb8088439d2b0807e5dd2661940dd24280b93e3e2359726150d50": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "730b224d835a04753ae62ea6ff941baf926e6e06321d7e726adbc06b20f0c660": {
    "name": "Foxveil",
    "type": "",
@@ -613,16 +618,6 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "760ac1b74631d17a46e9cc5c4851af01616c730f9404afef9aa9f00695afe258": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "77df0cd9dc240f5922e32092f963e0ad0a74be14e886b18eb0ebe875fcd63ddd": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "78bb83bb6bad63bec2418633ddb44361ebf8e1c58babaa878989276da61cd08c": {
    "name": "SNOWLIGHT",
    "type": "",
@@ -633,11 +628,6 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "7a787f9562a3c437b0970cfc70f6f23266e45cfc58008bb44216536b6cfa21f4": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "7a8219bd45c9bc23d3c95a4d37e697d9d3fe96ed90d667103a60dd54ef0024f4": {
    "name": "Foxveil",
    "type": "",
@@ -647,16 +637,6 @@
    "name": "AdWind",
    "type": "backdoor",
    "source": "objective-see"
-  },
-  "7c38995ce37a3c42f74dc835b3845a34939a04e2fcf37a80658e57556660acb3": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "7d972ae3396705082f530da9bca0157e39c7fc50bcb6605be89ab20f509c7c95": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "7de99c3d66358724f73941d95e76bb6c6d34df3f751b146ced4b8fc6270387ed": {
    "name": "Tored",
@@ -680,6 +660,11 @@
   },
   "8280cf2478379a7a2dce385f6450bf4f2576548d55d9b55f66494e79c900f2a9": {
    "name": "8280cf2478379a7a2dce385f6450bf4f2576548d55d9b55f66494e79c900f2a9",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "82af34215b29c7fbcbdf00030c18c04e8589799ec767dbf68054eb5c8f5202c5": {
+   "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -743,6 +728,11 @@
    "type": "",
    "source": "malwarebazaar"
   },
+  "8c21d6bc44ea9a6e76aa66a70f87edfd2acaa13947a08c133e7e27c26a9bd212": {
+   "name": "8c21d6bc44ea9a6e.bin",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "8cd9110b7f35e9f344afc6c7af59b63d415be1e20773af7e2764c36147e789fd": {
    "name": "PSides",
    "type": "",
@@ -753,15 +743,15 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "8d8249f334e8cc4d429a6f2ee5e38bf771e237c9dcb309146b7d57320c3dc13f": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "8da09fec9262d8bbeb07c4e403d1da88c04393c8fc5db408e1a3a3d86dddc552": {
    "name": "Dockster",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "8e3f4e221200e8705e8e20d015459c4244aa9e56c0aee46ab8fbe325de176bba": {
+   "name": "8e3f4e221200e870.bin",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "8f1938d082393713539abb9dfa8bfde8e1a09721f622e6e597d4560219ffca0d": {
    "name": "PPMiner",
@@ -777,11 +767,6 @@
    "name": "PintSized",
    "type": "backdoor",
    "source": "objective-see"
-  },
-  "90f1f1536232b31067acb5a20e1152de1f24397dd94fa71737ab89db7754bb26": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "919d049d5490adaaed70169ddd0537bfa2018a572e93b19801cf245f7fd28408": {
    "name": "Hydromac",
@@ -813,7 +798,22 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "9c94a54b74af342395df197ef4c44c573439e33378e4c64e9800cd9c9eada03b": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "9e3c0221df5aef1ea640a77a9a19f297a56577a4535828b86719e2e422b8df22": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "9e87b4258b7922a1a645d2899b34962892845fdf65598c73d69c36be70e5def4": {
+   "name": "SNOWLIGHT",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "9f9f6bd249ab3e9de822d7bb7e50a8239e7877b6030c8707de8438e9191d05c0": {
    "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
@@ -828,20 +828,10 @@
    "type": "",
    "source": "malwarebazaar"
   },
-  "a4721c4290e1021c69e470f075e798dbfee59151dbd07775c101e28477600945": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "a4d8367dc2df3a8539b9baf8ee48d09f5a8e9f9d2d58431909de0bb0816464a0": {
    "name": "GoPhoto",
    "type": "adware/pup",
    "source": "objective-see"
-  },
-  "a684e6f16f5748dd61f3bdaa9ad4192a09db42c7a3ce93ba4f9381fb818577e6": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "a771a1271c388f1ee0e5ae7076b22b4edec2a9509bdbe23ade6a6ad368bc4435": {
    "name": "IceFog (PrxlA)",
@@ -873,12 +863,22 @@
    "type": "",
    "source": "malwarebazaar"
   },
+  "ab9a6ffb583d969fcc6c0e027a485dc3c3fac38e9fa560494bde2e6b1c936d4d": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "abf20e5953e2802357b1886d762ef48193653530221f40788ab8ec384a5f45ac": {
    "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "ac1adf38d546e930f2082baf646eb634127b6f19c9e12ad13413756ed84d6f91": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "ac59a2414f54cab235bd0847ac99717ac376914b336520186a6da0267924408f": {
    "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
@@ -938,15 +938,15 @@
    "type": "backdoor",
    "source": "objective-see"
   },
-  "b2d75f9f38c3d254a53f2aa6facbc81b31a357160a3e331d1280e44ef545caa6": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "b34738e181a6119f23e930476ae949fc0c7c4ded6efa003019fa946c4e5b287a": {
    "name": "EvilQuest",
    "type": "backdoor",
    "source": "objective-see"
+  },
+  "b384ff6dcd0055fcad9d05df4bbc49c4afdc135238011e364c8fd1737bb09462": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "b3d93ac7b9ab16ac3adcea683e2c79634b4a7ac4c840a00d32b9058e87a2a13d": {
    "name": "AMOS",
@@ -968,17 +968,17 @@
    "type": "adware",
    "source": "objective-see"
   },
-  "b73f43f076a9031b376a77c4b00e570ed228338a983887e1e682407228c71701": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "b8d1678fd3106f030eea318ccb68a7a7a05a097548f18c4ef7071f20b689bc8e": {
    "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
   },
   "b9e111144490b912630c91b8f12a9f2bb5d7ebf6d1a8f1686b0dc96da86e41e4": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
+  },
+  "ba0bfadeec23f2ae11afa867f91daae3b4b76cc3c806b2b283c0552a137171ca": {
    "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
@@ -998,7 +998,7 @@
    "type": "adware",
    "source": "objective-see"
   },
-  "c171b68299b5863544fc24875308236ff4380a43795eb0da9d952274dfb274f3": {
+  "c0ad25d7883ad2db999a66c51519e43b4a59ca711c3710a7ff7cb2fef946bab5": {
    "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
@@ -1078,6 +1078,11 @@
    "type": "backdoor",
    "source": "objective-see"
   },
+  "d08034a9fa5ac5fcd346d8cb4972037e5c99347963752451cc4851f5b5f51ae4": {
+   "name": "SNOWLIGHT",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "d15a51bb1a88a8906a997a0d4c0d3fb35ddd64b722af23120600eeea989ecef9": {
    "name": "CpuMeaner",
    "type": "cryptominer",
@@ -1103,6 +1108,11 @@
    "type": "",
    "source": "malwarebazaar"
   },
+  "d312e8e76780b7bb9dd7ae78647110dd2ea01a8a8de33435ce9b2bc98f598243": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "d640a3947e7321591af86242dbdc095902f5a4336bd23940759b1083880b2c5b": {
    "name": "Foxveil",
    "type": "",
@@ -1112,11 +1122,6 @@
    "name": "Conduit (Trovi, VSearch)",
    "type": "adware",
    "source": "objective-see"
-  },
-  "d7cfaab21ba86c9ddb87a52d454d46bf34f82c278e2475fe43a166a9cbc9d3b4": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
   },
   "d852ee72d27509a259c203e61f0487ecf791e7ef5ba315ad3ca70d64f1c27aff": {
    "name": "Flasfa (FlsplyDp)",
@@ -1143,6 +1148,11 @@
    "type": "",
    "source": "malwarebazaar"
   },
+  "e1c913a8eb4cb67ba7b6a246611b8a792b99d3e2f62d8f84ca3c2a0cb3f1dff7": {
+   "name": "SNOWLIGHT",
+   "type": "",
+   "source": "malwarebazaar"
+  },
   "e2ffd0bc7d16a52538331f9da90d924848b61132da23dbef4e2b1d1829be3a9e": {
    "name": "e2ffd0bc7d16a525.bin",
    "type": "",
@@ -1155,11 +1165,6 @@
   },
   "e5573f3508614e6644df07e92fda90978053eea89f625ab65b56215adf4a6887": {
    "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "e7d8e2f1bb0522814714456fc44ffd4bcd30a114b97d2c4e2d55440dc6562224": {
-   "name": "SNOWLIGHT",
    "type": "",
    "source": "malwarebazaar"
   },
@@ -1203,11 +1208,6 @@
    "type": "cryptominer",
    "source": "objective-see"
   },
-  "f18780b65723c458ea03cc3b816ae811385d4c1f88023e8fd726ac951388a299": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
   "f261815905e77eebdb5c4ec06a7acdda7b68644b1f5155049f133be866d8b179": {
    "name": "HiddenLotus",
    "type": "backdoor",
@@ -1222,6 +1222,11 @@
    "name": "EvilEgg",
    "type": "dropper",
    "source": "objective-see"
+  },
+  "f5537a81af14755e5d91eca1c1e1dea1b8e058aaa17792be44a70f7ae6927aaa": {
+   "name": "Foxveil",
+   "type": "",
+   "source": "malwarebazaar"
   },
   "f5d76324cb8fcae7f00b6825e4c110ddfd6b32db452f1eca0f4cff958316869c": {
    "name": "Mughthesec (Safe Finder, Operator Mac)",
@@ -1244,11 +1249,6 @@
    "source": "objective-see"
   },
   "fb71d8ed45bef1d5a8c2e510ec18ccce5235e830bc130dd1cb7b1be11210e926": {
-   "name": "Foxveil",
-   "type": "",
-   "source": "malwarebazaar"
-  },
-  "fda28787e12c0722b7eaf20ff56293e9825a06ab16c11260ba9bf52d74a0c35e": {
    "name": "Foxveil",
    "type": "",
    "source": "malwarebazaar"
